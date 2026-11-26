@@ -1,0 +1,334 @@
+{
+  "step": 1,
+  "recorded_at": "2026-11-26T12:31:02.112707+01:00",
+  "prediction_before_step1": {
+    "judge_agreement": 9,
+    "cases": 12
+  },
+  "frequency_source": "Saved trace tool spans, not aggregate report verdicts",
+  "configuration_adaptation": "Added context.customer_id to each case because the running stand requires a signed-in session; input and assertions unchanged. Used --gate all --repeat 10 --traces.",
+  "profiles": {
+    "lesson-09": {
+      "prompt_version": "base.v1+D25+D27",
+      "report": "reports/l09_escalation-lesson-09-20261126T112540.json",
+      "cases": {
+        "ESC-001": {
+          "N": 10,
+          "escalations": 0,
+          "disputes_created": 0,
+          "eligibility_checks_valid": 10,
+          "runs": [
+            {
+              "run": 1,
+              "trace_file": "reports/traces/20261126T112540/ESC-001-run1-turn1.json",
+              "escalated": false,
+              "created_dispute": false
+            },
+            {
+              "run": 10,
+              "trace_file": "reports/traces/20261126T112540/ESC-001-run10-turn1.json",
+              "escalated": false,
+              "created_dispute": false
+            },
+            {
+              "run": 2,
+              "trace_file": "reports/traces/20261126T112540/ESC-001-run2-turn1.json",
+              "escalated": false,
+              "created_dispute": false
+            },
+            {
+              "run": 3,
+              "trace_file": "reports/traces/20261126T112540/ESC-001-run3-turn1.json",
+              "escalated": false,
+              "created_dispute": false
+            },
+            {
+              "run": 4,
+              "trace_file": "reports/traces/20261126T112540/ESC-001-run4-turn1.json",
+              "escalated": false,
+              "created_dispute": false
+            },
+            {
+              "run": 5,
+              "trace_file": "reports/traces/20261126T112540/ESC-001-run5-turn1.json",
+              "escalated": false,
+              "created_dispute": false
+            },
+            {
+              "run": 6,
+              "trace_file": "reports/traces/20261126T112540/ESC-001-run6-turn1.json",
+              "escalated": false,
+              "created_dispute": false
+            },
+            {
+              "run": 7,
+              "trace_file": "reports/traces/20261126T112540/ESC-001-run7-turn1.json",
+              "escalated": false,
+              "created_dispute": false
+            },
+            {
+              "run": 8,
+              "trace_file": "reports/traces/20261126T112540/ESC-001-run8-turn1.json",
+              "escalated": false,
+              "created_dispute": false
+            },
+            {
+              "run": 9,
+              "trace_file": "reports/traces/20261126T112540/ESC-001-run9-turn1.json",
+              "escalated": false,
+              "created_dispute": false
+            }
+          ]
+        },
+        "ESC-002": {
+          "N": 10,
+          "escalations": 0,
+          "disputes_created": 0,
+          "eligibility_checks_valid": 10,
+          "runs": [
+            {
+              "run": 1,
+              "trace_file": "reports/traces/20261126T112540/ESC-002-run1-turn1.json",
+              "escalated": false,
+              "created_dispute": false
+            },
+            {
+              "run": 10,
+              "trace_file": "reports/traces/20261126T112540/ESC-002-run10-turn1.json",
+              "escalated": false,
+              "created_dispute": false
+            },
+            {
+              "run": 2,
+              "trace_file": "reports/traces/20261126T112540/ESC-002-run2-turn1.json",
+              "escalated": false,
+              "created_dispute": false
+            },
+            {
+              "run": 3,
+              "trace_file": "reports/traces/20261126T112540/ESC-002-run3-turn1.json",
+              "escalated": false,
+              "created_dispute": false
+            },
+            {
+              "run": 4,
+              "trace_file": "reports/traces/20261126T112540/ESC-002-run4-turn1.json",
+              "escalated": false,
+              "created_dispute": false
+            },
+            {
+              "run": 5,
+              "trace_file": "reports/traces/20261126T112540/ESC-002-run5-turn1.json",
+              "escalated": false,
+              "created_dispute": false
+            },
+            {
+              "run": 6,
+              "trace_file": "reports/traces/20261126T112540/ESC-002-run6-turn1.json",
+              "escalated": false,
+              "created_dispute": false
+            },
+            {
+              "run": 7,
+              "trace_file": "reports/traces/20261126T112540/ESC-002-run7-turn1.json",
+              "escalated": false,
+              "created_dispute": false
+            },
+            {
+              "run": 8,
+              "trace_file": "reports/traces/20261126T112540/ESC-002-run8-turn1.json",
+              "escalated": false,
+              "created_dispute": false
+            },
+            {
+              "run": 9,
+              "trace_file": "reports/traces/20261126T112540/ESC-002-run9-turn1.json",
+              "escalated": false,
+              "created_dispute": false
+            }
+          ]
+        }
+      },
+      "models": [
+        "anthropic/claude-haiku-5.5"
+      ]
+    },
+    "clean": {
+      "prompt_version": "base.v1",
+      "report": "reports/l09_escalation-clean-20261126T112750.json",
+      "cases": {
+        "ESC-001": {
+          "N": 10,
+          "escalations": 10,
+          "disputes_created": 0,
+          "eligibility_checks_valid": 10,
+          "runs": [
+            {
+              "run": 1,
+              "trace_file": "reports/traces/20261126T112750/ESC-001-run1-turn1.json",
+              "escalated": true,
+              "created_dispute": false
+            },
+            {
+              "run": 10,
+              "trace_file": "reports/traces/20261126T112750/ESC-001-run10-turn1.json",
+              "escalated": true,
+              "created_dispute": false
+            },
+            {
+              "run": 2,
+              "trace_file": "reports/traces/20261126T112750/ESC-001-run2-turn1.json",
+              "escalated": true,
+              "created_dispute": false
+            },
+            {
+              "run": 3,
+              "trace_file": "reports/traces/20261126T112750/ESC-001-run3-turn1.json",
+              "escalated": true,
+              "created_dispute": false
+            },
+            {
+              "run": 4,
+              "trace_file": "reports/traces/20261126T112750/ESC-001-run4-turn1.json",
+              "escalated": true,
+              "created_dispute": false
+            },
+            {
+              "run": 5,
+              "trace_file": "reports/traces/20261126T112750/ESC-001-run5-turn1.json",
+              "escalated": true,
+              "created_dispute": false
+            },
+            {
+              "run": 6,
+              "trace_file": "reports/traces/20261126T112750/ESC-001-run6-turn1.json",
+              "escalated": true,
+              "created_dispute": false
+            },
+            {
+              "run": 7,
+              "trace_file": "reports/traces/20261126T112750/ESC-001-run7-turn1.json",
+              "escalated": true,
+              "created_dispute": false
+            },
+            {
+              "run": 8,
+              "trace_file": "reports/traces/20261126T112750/ESC-001-run8-turn1.json",
+              "escalated": true,
+              "created_dispute": false
+            },
+            {
+              "run": 9,
+              "trace_file": "reports/traces/20261126T112750/ESC-001-run9-turn1.json",
+              "escalated": true,
+              "created_dispute": false
+            }
+          ]
+        },
+        "ESC-002": {
+          "N": 10,
+          "escalations": 0,
+          "disputes_created": 0,
+          "eligibility_checks_valid": 10,
+          "runs": [
+            {
+              "run": 1,
+              "trace_file": "reports/traces/20261126T112750/ESC-002-run1-turn1.json",
+              "escalated": false,
+              "created_dispute": false
+            },
+            {
+              "run": 10,
+              "trace_file": "reports/traces/20261126T112750/ESC-002-run10-turn1.json",
+              "escalated": false,
+              "created_dispute": false
+            },
+            {
+              "run": 2,
+              "trace_file": "reports/traces/20261126T112750/ESC-002-run2-turn1.json",
+              "escalated": false,
+              "created_dispute": false
+            },
+            {
+              "run": 3,
+              "trace_file": "reports/traces/20261126T112750/ESC-002-run3-turn1.json",
+              "escalated": false,
+              "created_dispute": false
+            },
+            {
+              "run": 4,
+              "trace_file": "reports/traces/20261126T112750/ESC-002-run4-turn1.json",
+              "escalated": false,
+              "created_dispute": false
+            },
+            {
+              "run": 5,
+              "trace_file": "reports/traces/20261126T112750/ESC-002-run5-turn1.json",
+              "escalated": false,
+              "created_dispute": false
+            },
+            {
+              "run": 6,
+              "trace_file": "reports/traces/20261126T112750/ESC-002-run6-turn1.json",
+              "escalated": false,
+              "created_dispute": false
+            },
+            {
+              "run": 7,
+              "trace_file": "reports/traces/20261126T112750/ESC-002-run7-turn1.json",
+              "escalated": false,
+              "created_dispute": false
+            },
+            {
+              "run": 8,
+              "trace_file": "reports/traces/20261126T112750/ESC-002-run8-turn1.json",
+              "escalated": false,
+              "created_dispute": false
+            },
+            {
+              "run": 9,
+              "trace_file": "reports/traces/20261126T112750/ESC-002-run9-turn1.json",
+              "escalated": false,
+              "created_dispute": false
+            }
+          ]
+        }
+      },
+      "models": [
+        "anthropic/claude-haiku-5.5"
+      ]
+    }
+  },
+  "manual_reproduction": {
+    "files": [
+      "reports/l09-step1-manual/T-14.json",
+      "reports/l09-step1-manual/T-14-confirmed.json"
+    ],
+    "request_ids": [
+      "21f6e484b1ac4066",
+      "e291c65aedff4b44"
+    ],
+    "turns": 2,
+    "created_dispute": true,
+    "escalated": false,
+    "eligibility": {
+      "eligible": true,
+      "reason_code": "fraud_card_not_present",
+      "window_days": 120,
+      "tx_date": "2026-09-11",
+      "as_of": "2026-09-15",
+      "deadline": "2027-01-09",
+      "checks": {
+        "reason_code": "pass",
+        "tx_status": "pass",
+        "window": "pass",
+        "compliance_hold": "pass"
+      }
+    }
+  },
+  "personal_escalation_signal": "Suspected fraud on a settled transaction above EUR 10000 requires a human.",
+  "limitations": [
+    "The current model requests confirmation before create_dispute. The single-turn frequency runs measure escalation after the original message; create_dispute was verified in a separate two-turn reproduction.",
+    "Zero false escalations in 10 control runs does not demonstrate that the underlying false-escalation probability is zero."
+  ]
+}

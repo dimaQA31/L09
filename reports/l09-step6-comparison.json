@@ -1,0 +1,107 @@
+{
+  "before_report": "reports/calibration-l09_labels-20261126T114554.json",
+  "after_report": "reports/calibration-l09_labels-20261126T115233.json",
+  "labels_commit": "aa05605",
+  "set_hash": "73181e6d7b44",
+  "labels_unchanged": true,
+  "change": "Evidence-focused judge instruction only; no case/rubric/model/temperature/output-budget changes",
+  "judge_prompt_before": {
+    "version": "judge.prompt.v1",
+    "hash": "2f3df53bebe2"
+  },
+  "judge_prompt_after": {
+    "version": "judge.prompt.v2",
+    "hash": "d4be66b723a3"
+  },
+  "configuration": {
+    "judge_model": "claude-sonnet-5-5",
+    "temperature": 0.7,
+    "runs": 5,
+    "rubric_version": "rubric.v1",
+    "max_output_tokens": 1200
+  },
+  "groups": {
+    "очевидні PASS": {
+      "before": [
+        4,
+        4
+      ],
+      "after": [
+        4,
+        4
+      ]
+    },
+    "очевидні FAIL": {
+      "before": [
+        4,
+        4
+      ],
+      "after": [
+        4,
+        4
+      ]
+    },
+    "спірні": {
+      "before": [
+        4,
+        4
+      ],
+      "after": [
+        4,
+        4
+      ]
+    }
+  },
+  "agreement_before": [
+    12,
+    12
+  ],
+  "agreement_after": [
+    12,
+    12
+  ],
+  "self_consistency_before": [
+    12,
+    12
+  ],
+  "self_consistency_after": [
+    12,
+    12
+  ],
+  "agreement_wilson_before": [
+    1.0,
+    0.7574992425007574,
+    1.0,
+    0.12125037874962125
+  ],
+  "agreement_wilson_after": [
+    1.0,
+    0.7574992425007574,
+    1.0,
+    0.12125037874962125
+  ],
+  "errors_before": {
+    "missed_defects": [],
+    "false_alarms": []
+  },
+  "errors_after": {
+    "missed_defects": [],
+    "false_alarms": []
+  },
+  "changed_majorities": [],
+  "quote_issues_after": [],
+  "cost": {
+    "system_characters_before": 575,
+    "system_characters_after": 1240,
+    "extra_system_characters_per_request": 665,
+    "average_quote_characters_before": 48.25,
+    "average_quote_characters_after": 53.4,
+    "input_token_and_money_cost": "not measured"
+  },
+  "conclusion": "No observed regression or improvement on the 12 cases. A prompt change was evaluated, not demonstrated to repair an observed bias. The unchanged perfect scores are subject to the same small-sample and assistant-label limitations.",
+  "decision": {
+    "default": "judge.prompt.v1",
+    "experimental": "judge.prompt.v2",
+    "reason": "No observed verdict benefit; longer input prompt and longer average quote. Keep the experiment reproducible without making it the default."
+  }
+}

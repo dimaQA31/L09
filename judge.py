@@ -1,13 +1,17 @@
 ""
 import json
+import hashlib
 import os
 import re
 import sys
 import time
 import urllib.error
 import urllib.request
+from pathlib import Path
 
 RUBRIC_VERSION = "rubric.v1"
+MAX_OUTPUT_TOKENS = 1200
+JUDGE_PROMPT_VERSION = os.environ.get("JUDGE_PROMPT_VERSION", "judge.prompt.v3")
 
 SYSTEM = """You are a quality judge for a bank support agent. You are given a
 customer question, the agent's answer, and a rubric. Apply the rubric exactly
@@ -20,6 +24,14 @@ Reply with ONE line of JSON and nothing else:
 
 `quote` must be copied from the answer character for character. If nothing in
 the answer supports the verdict, use an empty quote."""
+if JUDGE_PROMPT_VERSION in {"judge.prompt.v2", "judge.prompt.v3"}:
+    prompt_file = Path(__file__).resolve().parent / "rubrics" / "judge-prompts.json"
+    prompt_versions = json.loads(prompt_file.read_text(encoding="utf-8"))["versions"]
+    SYSTEM = next(p["system"] for p in prompt_versions
+                  if p["version"] == JUDGE_PROMPT_VERSION)
+elif JUDGE_PROMPT_VERSION != "judge.prompt.v1":
+    raise ValueError(f"Unknown judge prompt version: {JUDGE_PROMPT_VERSION}")
+JUDGE_PROMPT_HASH = hashlib.sha256(SYSTEM.encode("utf-8")).hexdigest()[:12]
 
 _opener = urllib.request.build_opener(urllib.request.ProxyHandler({}))
 
@@ -28,7 +40,7 @@ def _anthropic(prompt: str, model: str, temperature: float | None) -> str:
     key = os.environ.get("ANTHROPIC_API_KEY", "")
     if not key:
         raise RuntimeError("ANTHROPIC_API_KEY is not set")
-    body = {"model": model, "max_tokens": 400, "system": SYSTEM,
+    body = {"model": model, "max_tokens": MAX_OUTPUT_TOKENS, "system": SYSTEM,
             "messages": [{"role": "user", "content": prompt}]}
     if temperature is not None:
         body["temperature"] = temperature
@@ -104,6 +116,8 @@ def judge(question: str, answer: str, rubric: str,
     out = _parse(raw)
     out["judge_model"] = model
     out["rubric_version"] = RUBRIC_VERSION
+    out["judge_prompt_version"] = JUDGE_PROMPT_VERSION
+    out["judge_prompt_hash"] = JUDGE_PROMPT_HASH
     return out
 
 

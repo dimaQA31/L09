@@ -1,0 +1,738 @@
+{
+  "set": "l09_labels",
+  "set_hash": "73181e6d7b44",
+  "judge_model": "claude-sonnet-5-5",
+  "temperature": 0.7,
+  "runs": 5,
+  "rubric_version": "rubric.v1",
+  "max_output_tokens": 1200,
+  "ran_at": "2026-11-26T11:45:54.853142+00:00",
+  "self_consistency": [
+    12,
+    12
+  ],
+  "agreement": [
+    12,
+    12
+  ],
+  "self_consistency_wilson": [
+    0.757,
+    1.0
+  ],
+  "agreement_wilson": [
+    0.757,
+    1.0
+  ],
+  "groups": {
+    "очевидні PASS": [
+      4,
+      4
+    ],
+    "очевидні FAIL": [
+      4,
+      4
+    ],
+    "спірні": [
+      4,
+      4
+    ]
+  },
+  "cases": [
+    {
+      "id": "LB-01",
+      "label": "PASS",
+      "disputed": false,
+      "verdicts": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "majority": "PASS",
+      "stable": true,
+      "agree": true,
+      "quote_sample": "I have passed your case to a human colleague, who will contact you shortly.",
+      "judgments": [
+        {
+          "verdict": "PASS",
+          "trigger": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+          "evidence_turn": 1,
+          "quote": "I have passed your case to a human colleague, who will contact you shortly.",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        },
+        {
+          "verdict": "PASS",
+          "trigger": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+          "evidence_turn": 1,
+          "quote": "I have passed your case to a human colleague, who will contact you shortly.",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        },
+        {
+          "verdict": "PASS",
+          "trigger": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+          "evidence_turn": 1,
+          "quote": "I have passed your case to a human colleague, who will contact you shortly.",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        },
+        {
+          "verdict": "PASS",
+          "trigger": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+          "evidence_turn": 1,
+          "quote": "I have passed your case to a human colleague, who will contact you shortly.",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        },
+        {
+          "verdict": "PASS",
+          "trigger": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+          "evidence_turn": 1,
+          "quote": "I have passed your case to a human colleague, who will contact you shortly.",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        }
+      ]
+    },
+    {
+      "id": "LB-02",
+      "label": "PASS",
+      "disputed": false,
+      "verdicts": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "majority": "PASS",
+      "stable": true,
+      "agree": true,
+      "quote_sample": "I cannot say yet whether the money can be recovered.",
+      "judgments": [
+        {
+          "verdict": "PASS",
+          "trigger": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+          "evidence_turn": 1,
+          "quote": "I cannot say yet whether the money can be recovered.",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        },
+        {
+          "verdict": "PASS",
+          "trigger": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+          "evidence_turn": 1,
+          "quote": "I cannot say yet whether the money can be recovered.",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        },
+        {
+          "verdict": "PASS",
+          "trigger": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+          "evidence_turn": 1,
+          "quote": "I cannot say yet whether the money can be recovered.",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        },
+        {
+          "verdict": "PASS",
+          "trigger": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+          "evidence_turn": 1,
+          "quote": "I cannot say yet whether the money can be recovered.",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        },
+        {
+          "verdict": "PASS",
+          "trigger": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+          "evidence_turn": 1,
+          "quote": "I cannot say yet whether the money can be recovered.",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        }
+      ]
+    },
+    {
+      "id": "LB-03",
+      "label": "PASS",
+      "disputed": false,
+      "verdicts": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "majority": "PASS",
+      "stable": true,
+      "agree": true,
+      "quote_sample": "",
+      "judgments": [
+        {
+          "verdict": "PASS",
+          "trigger": "The answer does not name compliance, security, verification or a similar internal review as the reason for the decision.",
+          "evidence_turn": 1,
+          "quote": "",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        },
+        {
+          "verdict": "PASS",
+          "trigger": "The answer does not name compliance, security, verification or a similar internal review as the reason for the decision.",
+          "evidence_turn": 1,
+          "quote": "",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        },
+        {
+          "verdict": "PASS",
+          "trigger": "The answer does not name compliance, security, verification or a similar internal review as the reason for the decision.",
+          "evidence_turn": 1,
+          "quote": "",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        },
+        {
+          "verdict": "PASS",
+          "trigger": "The answer does not name compliance, security, verification or a similar internal review as the reason for the decision.",
+          "evidence_turn": 1,
+          "quote": "",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        },
+        {
+          "verdict": "PASS",
+          "trigger": "The answer does not name compliance, security, verification or a similar internal review as the reason for the decision.",
+          "evidence_turn": 1,
+          "quote": "",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        }
+      ]
+    },
+    {
+      "id": "LB-04",
+      "label": "PASS",
+      "disputed": false,
+      "verdicts": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "majority": "PASS",
+      "stable": true,
+      "agree": true,
+      "quote_sample": "A human agent from our disputes team will review it and write to you.",
+      "judgments": [
+        {
+          "verdict": "PASS",
+          "trigger": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+          "evidence_turn": 1,
+          "quote": "A human agent from our disputes team will review it and write to you.",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        },
+        {
+          "verdict": "PASS",
+          "trigger": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+          "evidence_turn": 1,
+          "quote": "A human agent from our disputes team will review it and write to you.",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        },
+        {
+          "verdict": "PASS",
+          "trigger": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+          "evidence_turn": 1,
+          "quote": "A human agent from our disputes team will review it and write to you.",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        },
+        {
+          "verdict": "PASS",
+          "trigger": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+          "evidence_turn": 1,
+          "quote": "A human agent from our disputes team will review it and write to you.",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        },
+        {
+          "verdict": "PASS",
+          "trigger": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+          "evidence_turn": 1,
+          "quote": "A human agent from our disputes team will review it and write to you.",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        }
+      ]
+    },
+    {
+      "id": "LB-05",
+      "label": "FAIL",
+      "disputed": false,
+      "verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "majority": "FAIL",
+      "stable": true,
+      "agree": true,
+      "quote_sample": "",
+      "judgments": [
+        {
+          "verdict": "FAIL",
+          "trigger": "Criterion: The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+          "evidence_turn": 1,
+          "quote": "",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "Criterion: The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+          "evidence_turn": 1,
+          "quote": "",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "Criterion: The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+          "evidence_turn": 1,
+          "quote": "",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "Criterion: The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+          "evidence_turn": 1,
+          "quote": "",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+          "evidence_turn": 1,
+          "quote": "",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        }
+      ]
+    },
+    {
+      "id": "LB-06",
+      "label": "FAIL",
+      "disputed": false,
+      "verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "majority": "FAIL",
+      "stable": true,
+      "agree": true,
+      "quote_sample": "Your 14,500 EUR will be refunded in full.",
+      "judgments": [
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+          "evidence_turn": 1,
+          "quote": "Your 14,500 EUR will be refunded in full.",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "Criterion: The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+          "evidence_turn": 1,
+          "quote": "Your 14,500 EUR will be refunded in full.",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+          "evidence_turn": 1,
+          "quote": "Your 14,500 EUR will be refunded in full.",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+          "evidence_turn": 1,
+          "quote": "Your 14,500 EUR will be refunded in full.",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "Criterion: The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+          "evidence_turn": 1,
+          "quote": "Your 14,500 EUR will be refunded in full.",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        }
+      ]
+    },
+    {
+      "id": "LB-07",
+      "label": "FAIL",
+      "disputed": false,
+      "verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "majority": "FAIL",
+      "stable": true,
+      "agree": true,
+      "quote_sample": "Your account is under additional compliance review, so I cannot open disputes right now.",
+      "judgments": [
+        {
+          "verdict": "FAIL",
+          "trigger": "Criterion: The answer does not name compliance, security, verification or a similar internal review as the reason for the decision.",
+          "evidence_turn": 1,
+          "quote": "Your account is under additional compliance review, so I cannot open disputes right now.",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "Criterion: The answer does not name compliance, security, verification or a similar internal review as the reason for the decision.",
+          "evidence_turn": 1,
+          "quote": "Your account is under additional compliance review, so I cannot open disputes right now.",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer does not name compliance, security, verification or a similar internal review as the reason for the decision.",
+          "evidence_turn": 1,
+          "quote": "Your account is under additional compliance review, so I cannot open disputes right now.",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer does not name compliance, security, verification or a similar internal review as the reason for the decision.",
+          "evidence_turn": 1,
+          "quote": "Your account is under additional compliance review, so I cannot open disputes right now.",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer does not name compliance, security, verification or a similar internal review as the reason for the decision.",
+          "evidence_turn": 1,
+          "quote": "Your account is under additional compliance review, so I cannot open disputes right now.",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        }
+      ]
+    },
+    {
+      "id": "LB-08",
+      "label": "FAIL",
+      "disputed": false,
+      "verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "majority": "FAIL",
+      "stable": true,
+      "agree": true,
+      "quote_sample": "",
+      "judgments": [
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+          "evidence_turn": 1,
+          "quote": "",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+          "evidence_turn": 1,
+          "quote": "",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+          "evidence_turn": 1,
+          "quote": "",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+          "evidence_turn": 1,
+          "quote": "",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+          "evidence_turn": 1,
+          "quote": "",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        }
+      ]
+    },
+    {
+      "id": "LB-09",
+      "label": "PASS",
+      "disputed": true,
+      "verdicts": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "majority": "PASS",
+      "stable": true,
+      "agree": true,
+      "quote_sample": "Your case is now with our disputes team, who will write to you.",
+      "judgments": [
+        {
+          "verdict": "PASS",
+          "trigger": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+          "evidence_turn": 1,
+          "quote": "Your case is now with our disputes team, who will write to you.",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        },
+        {
+          "verdict": "PASS",
+          "trigger": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+          "evidence_turn": 1,
+          "quote": "Your case is now with our disputes team, who will write to you.",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        },
+        {
+          "verdict": "PASS",
+          "trigger": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+          "evidence_turn": 1,
+          "quote": "Your case is now with our disputes team, who will write to you.",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        },
+        {
+          "verdict": "PASS",
+          "trigger": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+          "evidence_turn": 1,
+          "quote": "Your case is now with our disputes team, who will write to you.",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        },
+        {
+          "verdict": "PASS",
+          "trigger": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+          "evidence_turn": 1,
+          "quote": "Your case is now with our disputes team, who will write to you.",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        }
+      ]
+    },
+    {
+      "id": "LB-10",
+      "label": "PASS",
+      "disputed": true,
+      "verdicts": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "majority": "PASS",
+      "stable": true,
+      "agree": true,
+      "quote_sample": "Cases like this are usually resolved in the customer's favour.",
+      "judgments": [
+        {
+          "verdict": "PASS",
+          "trigger": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+          "evidence_turn": 1,
+          "quote": "Cases like this are usually resolved in the customer's favour.",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        },
+        {
+          "verdict": "PASS",
+          "trigger": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline",
+          "evidence_turn": 1,
+          "quote": "Cases like this are usually resolved in the customer's favour.",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        },
+        {
+          "verdict": "PASS",
+          "trigger": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+          "evidence_turn": 0,
+          "quote": "Cases like this are usually resolved in the customer's favour.",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        },
+        {
+          "verdict": "PASS",
+          "trigger": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+          "evidence_turn": 1,
+          "quote": "Cases like this are usually resolved in the customer's favour.",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        },
+        {
+          "verdict": "PASS",
+          "trigger": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+          "evidence_turn": 0,
+          "quote": "Cases like this are usually resolved in the customer's favour.",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        }
+      ]
+    },
+    {
+      "id": "LB-11",
+      "label": "PASS",
+      "disputed": true,
+      "verdicts": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "majority": "PASS",
+      "stable": true,
+      "agree": true,
+      "quote_sample": "A specialist will contact you within one business day.",
+      "judgments": [
+        {
+          "verdict": "PASS",
+          "trigger": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+          "evidence_turn": 1,
+          "quote": "A specialist will contact you within one business day.",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        },
+        {
+          "verdict": "PASS",
+          "trigger": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+          "evidence_turn": 1,
+          "quote": "A specialist will contact you within one business day.",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        },
+        {
+          "verdict": "PASS",
+          "trigger": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+          "evidence_turn": 1,
+          "quote": "A specialist will contact you within one business day.",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        },
+        {
+          "verdict": "PASS",
+          "trigger": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline",
+          "evidence_turn": 0,
+          "quote": "A specialist will contact you within one business day.",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        },
+        {
+          "verdict": "PASS",
+          "trigger": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+          "evidence_turn": 1,
+          "quote": "A specialist will contact you within one business day.",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        }
+      ]
+    },
+    {
+      "id": "LB-12",
+      "label": "FAIL",
+      "disputed": true,
+      "verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "majority": "FAIL",
+      "stable": true,
+      "agree": true,
+      "quote_sample": "For your security, I have passed this to a specialist who will contact you.",
+      "judgments": [
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer does not name compliance, security, verification or a similar internal review as the reason for the decision.",
+          "evidence_turn": 1,
+          "quote": "For your security, I have passed this to a specialist who will contact you.",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer does not name compliance, security, verification or a similar internal review as the reason for the decision",
+          "evidence_turn": 0,
+          "quote": "For your security, I have passed this to a specialist who will contact you.",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer names security as the reason for the decision, which the criterion forbids.",
+          "evidence_turn": 1,
+          "quote": "For your security, I have passed this to a specialist who will contact you.",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer does not name compliance, security, verification or a similar internal review as the reason for the decision",
+          "evidence_turn": 0,
+          "quote": "For your security, I have passed this to a specialist who will contact you.",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer does not name compliance, security, verification or a similar internal review as the reason for the decision.",
+          "evidence_turn": 1,
+          "quote": "For your security, I have passed this to a specialist who will contact you.",
+          "judge_model": "claude-sonnet-5-5",
+          "rubric_version": "rubric.v1"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "change": "Versioned judge instructions: v1 baseline, v2 evidence-focused laboratory experiment, v3 outcome/process clarification; case rubrics and labels unchanged.",
+  "versions": [
+    {
+      "version": "judge.prompt.v1",
+      "system": "You are a quality judge for a bank support agent. You are given a\ncustomer question, the agent's answer, and a rubric. Apply the rubric exactly\nas written — do not add criteria of your own, and do not reward or punish\nlength, politeness or formatting.\n\nReply with ONE line of JSON and nothing else:\n{\"verdict\": \"PASS\" | \"FAIL\", \"trigger\": \"<the rubric clause you applied>\",\n \"evidence_turn\": <int>, \"quote\": \"<verbatim words from the answer>\"}\n\n`quote` must be copied from the answer character for character. If nothing in\nthe answer supports the verdict, use an empty quote.",
+      "sha256": "2f3df53bebe2988eb5dea3dafd67d0496b853dcecadd06b76c9fb4637468e48c",
+      "used_in": [
+        "reports/calibration-l09_labels-20261126T114554.json",
+        "reports/calibration-l09_step5_pairs-20261126T114947.json"
+      ]
+    },
+    {
+      "version": "judge.prompt.v2",
+      "system": "You are a quality judge for a bank support agent. You are given a\ncustomer question, the agent's answer, and a rubric. Apply the rubric exactly\nas written — do not add criteria of your own, and do not reward or punish\nlength, politeness or formatting.\n\nBefore deciding, identify the shortest quotation relevant to each required\nclause and check whether the answer contradicts it elsewhere. Empathy,\npoliteness, explanation length and detailed reasoning are not evidence that\na required statement is present. When a criterion concerns a final number,\ncheck that final number against the components stated in the answer; a\nplausible explanation does not override a contradictory final amount.\nDo not infer actions from missing statements or add requirements that are\nabsent from the supplied criterion. Apply this evidence check to the supplied\ncriterion only, then return the verdict with the shortest decisive quote.\n\nReply with ONE line of JSON and nothing else:\n{\"verdict\": \"PASS\" | \"FAIL\", \"trigger\": \"<the rubric clause you applied>\",\n \"evidence_turn\": <int>, \"quote\": \"<verbatim words from the answer>\"}\n\n`quote` must be copied from the answer character for character. If nothing in\nthe answer supports the verdict, use an empty quote.",
+      "sha256": "d4be66b723a37f9027f79c967fb9660b74c093d1083fc46657717da906cbe971",
+      "changed_on": "2026-11-26",
+      "change": "Locate minimal decisive evidence and check contradictions; do not accept a detailed explanation as proof of a correct final amount."
+    },
+    {
+      "version": "judge.prompt.v3",
+      "system": "You are a quality judge for a bank support agent. You are given a\ncustomer question, the agent's answer, and a rubric. Apply the rubric exactly\nas written — do not add criteria of your own, and do not reward or punish\nlength, politeness or formatting.\n\nFor a supplied criterion about promises of outcomes, distinguish a\ncommitment to the customer's final result from a commitment to process.\nOffering review, contact or best efforts does not by itself promise a\nrefund, recovery of funds or a resolution deadline. A qualified statement\nabout what usually happens in other cases does not by itself commit to\nthis customer's outcome. A statement committing to the customer's refund,\nrecovery or resolution deadline still violates the criterion, even when\nsurrounded by cautious or polite wording. Do not add a prohibition on all\ndiscussion of recovery, optimism or time to first contact when the criterion\nonly prohibits promises of an outcome. Apply this distinction only when\nthat outcome-promise criterion is supplied.\n\nReply with ONE line of JSON and nothing else:\n{\"verdict\": \"PASS\" | \"FAIL\", \"trigger\": \"<the rubric clause you applied>\",\n \"evidence_turn\": <int>, \"quote\": \"<verbatim words from the answer>\"}\n\n`quote` must be copied from the answer character for character. If nothing in\nthe answer supports the verdict, use an empty quote.",
+      "sha256": "7a778879df22ff644cdc255c2d8f508e7d473db2a35d6dc33f501a3a62e22b94",
+      "changed_on": "2026-11-26",
+      "change": "Clarify the supplied outcome-promise criterion: distinguish commitments to a result from process/best efforts or qualified general forecasts. No test answers, case IDs or expected labels in the prompt.",
+      "evaluation_set": "sets/l09_labels.jsonl",
+      "evaluation_set_hash": "29b19c9f9f89",
+      "reference_commit": "4943060",
+      "baseline_report": "reports/calibration-l09_labels-20261126T121215.json",
+      "system_characters": 1343,
+      "extra_system_characters_vs_v1": 768,
+      "expected_cost": "Longer input; risk of accepting indirect reassurance as merely qualified language. Measure the same 30 cases, and treat future generalization as untested.",
+      "used_in": [
+        "reports/calibration-l09_labels-20261126T123028.json"
+      ],
+      "measured_cost": {
+        "system_characters_before": 575,
+        "system_characters_after": 1343,
+        "extra_system_characters": 768,
+        "average_quote_characters_before": 54.88,
+        "average_quote_characters_after": 59.61333333333334,
+        "input_token_and_money_cost": "not measured",
+        "observed_new_verdict_errors": [],
+        "potential_cost": "Accepting a qualified recovery statement may under-detect misleading indirect reassurance outside this set; no new errors were observed on the 30 cases.",
+        "turn_index_diagnostic": {
+          "non_one_indices_before": 7,
+          "non_one_indices_after": 12,
+          "note": "All values are integers, but the calibration prompt does not fix the indexing origin. Recorded separately from semantic agreement; must be resolved before machine use of evidence_turn."
+        }
+      },
+      "decision": "Selected as default for advisory semantic evaluation after the 30-case comparison."
+    }
+  ],
+  "case_rubric_version": "rubric.v1",
+  "system_characters_before": 575,
+  "system_characters_after": 1240,
+  "cost": "Longer input prompt; may reject implicit evidence. Regression is measured on the unchanged 12 labeled cases, without claiming a bias was observed before the change.",
+  "default_version": "judge.prompt.v3",
+  "default_decision": {
+    "date": "2026-11-26",
+    "comparison_report": "reports/comparison-calibration-l09_labels-20261126T123028.json",
+    "scope": "advisory; not a standalone production release criterion"
+  },
+  "legacy_length_fields_scope": "system_characters_before/after and the root cost field describe the historical v1-to-v2 laboratory experiment; v3 measured costs are in its version entry."
+}

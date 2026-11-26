@@ -1,0 +1,24 @@
+{
+  "report": "reports/calibration-l09_labels-20261126T114554.json",
+  "labels_commit": "aa05605",
+  "labels_unchanged": true,
+  "set_hash_verified": true,
+  "valid_judgments": 60,
+  "quote_issues": [],
+  "interrupted_attempt": {
+    "completed_cases": 9,
+    "successful_judgments": 45,
+    "next_case": "LB-10",
+    "error": "judge returned no JSON: empty response",
+    "max_output_tokens": 400,
+    "full_judgment_payloads_retained": false
+  },
+  "completed_attempt": {
+    "successful_judgments": 60,
+    "max_output_tokens": 1200,
+    "full_judgment_payloads_retained": true
+  },
+  "total_successful_judgments_across_attempts": 105,
+  "known_invalid_output_count": 1,
+  "note": "The completed attempt alone supplies the calibration metrics. The interrupted attempt is excluded, including its 45 successful judgments; no labels or rubric were changed. Provider-level HTTP retries were not separately counted."
+}

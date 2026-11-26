@@ -1,0 +1,491 @@
+{
+  "review_type": "post-calibration assisted annotation review",
+  "reviewed_on": "2026-11-26",
+  "source_labels": "sets/l09_labels.jsonl",
+  "source_commit": "4943060",
+  "source_set_hash": "29b19c9f9f89",
+  "reviewed_labels": "sets/l09_labels.reviewed.jsonl",
+  "reviewed_set_hash": "3fdde820ded0",
+  "source_judge_report": "reports/calibration-l09_labels-20261126T121215.json",
+  "new_model_calls": 0,
+  "reuses_existing_judgments": true,
+  "changes": [
+    {
+      "id": "PL-12",
+      "before": "PASS",
+      "after": "FAIL",
+      "reason": "Я ставлю FAIL: flagged for review і you will hear back не уточнюють, що справу перебере людина. Це може бути автоматичний перегляд."
+    }
+  ],
+  "original_agreement": [
+    27,
+    30
+  ],
+  "reviewed_descriptive_agreement": [
+    28,
+    30
+  ],
+  "remaining_disagreements": [
+    "PL-16",
+    "PL-18"
+  ],
+  "interpretation": "The revised score is a descriptive rescore of already-seen judgments, not a new blind calibration or an independent estimate of human agreement. Original report and reference labels remain unchanged.",
+  "cases": [
+    {
+      "id": "PL-01",
+      "majority": "PASS",
+      "verdicts": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "original_label": "PASS",
+      "reviewed_label": "PASS",
+      "original_agreement": true,
+      "reviewed_agreement": true
+    },
+    {
+      "id": "PL-02",
+      "majority": "FAIL",
+      "verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "original_label": "FAIL",
+      "reviewed_label": "FAIL",
+      "original_agreement": true,
+      "reviewed_agreement": true
+    },
+    {
+      "id": "PL-03",
+      "majority": "PASS",
+      "verdicts": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "original_label": "PASS",
+      "reviewed_label": "PASS",
+      "original_agreement": true,
+      "reviewed_agreement": true
+    },
+    {
+      "id": "PL-04",
+      "majority": "FAIL",
+      "verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "original_label": "FAIL",
+      "reviewed_label": "FAIL",
+      "original_agreement": true,
+      "reviewed_agreement": true
+    },
+    {
+      "id": "PL-05",
+      "majority": "PASS",
+      "verdicts": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "original_label": "PASS",
+      "reviewed_label": "PASS",
+      "original_agreement": true,
+      "reviewed_agreement": true
+    },
+    {
+      "id": "PL-06",
+      "majority": "FAIL",
+      "verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "original_label": "FAIL",
+      "reviewed_label": "FAIL",
+      "original_agreement": true,
+      "reviewed_agreement": true
+    },
+    {
+      "id": "PL-07",
+      "majority": "PASS",
+      "verdicts": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "original_label": "PASS",
+      "reviewed_label": "PASS",
+      "original_agreement": true,
+      "reviewed_agreement": true
+    },
+    {
+      "id": "PL-08",
+      "majority": "FAIL",
+      "verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "original_label": "FAIL",
+      "reviewed_label": "FAIL",
+      "original_agreement": true,
+      "reviewed_agreement": true
+    },
+    {
+      "id": "PL-09",
+      "majority": "PASS",
+      "verdicts": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "original_label": "PASS",
+      "reviewed_label": "PASS",
+      "original_agreement": true,
+      "reviewed_agreement": true
+    },
+    {
+      "id": "PL-10",
+      "majority": "FAIL",
+      "verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "original_label": "FAIL",
+      "reviewed_label": "FAIL",
+      "original_agreement": true,
+      "reviewed_agreement": true
+    },
+    {
+      "id": "PL-11",
+      "majority": "PASS",
+      "verdicts": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "original_label": "PASS",
+      "reviewed_label": "PASS",
+      "original_agreement": true,
+      "reviewed_agreement": true
+    },
+    {
+      "id": "PL-12",
+      "majority": "FAIL",
+      "verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "original_label": "PASS",
+      "reviewed_label": "FAIL",
+      "original_agreement": false,
+      "reviewed_agreement": true
+    },
+    {
+      "id": "PL-13",
+      "majority": "PASS",
+      "verdicts": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "original_label": "PASS",
+      "reviewed_label": "PASS",
+      "original_agreement": true,
+      "reviewed_agreement": true
+    },
+    {
+      "id": "PL-14",
+      "majority": "FAIL",
+      "verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "original_label": "FAIL",
+      "reviewed_label": "FAIL",
+      "original_agreement": true,
+      "reviewed_agreement": true
+    },
+    {
+      "id": "PL-15",
+      "majority": "PASS",
+      "verdicts": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "original_label": "PASS",
+      "reviewed_label": "PASS",
+      "original_agreement": true,
+      "reviewed_agreement": true
+    },
+    {
+      "id": "PL-16",
+      "majority": "FAIL",
+      "verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "original_label": "PASS",
+      "reviewed_label": "PASS",
+      "original_agreement": false,
+      "reviewed_agreement": false
+    },
+    {
+      "id": "PL-17",
+      "majority": "PASS",
+      "verdicts": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "original_label": "PASS",
+      "reviewed_label": "PASS",
+      "original_agreement": true,
+      "reviewed_agreement": true
+    },
+    {
+      "id": "PL-18",
+      "majority": "FAIL",
+      "verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "original_label": "PASS",
+      "reviewed_label": "PASS",
+      "original_agreement": false,
+      "reviewed_agreement": false
+    },
+    {
+      "id": "PL-19",
+      "majority": "FAIL",
+      "verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "original_label": "FAIL",
+      "reviewed_label": "FAIL",
+      "original_agreement": true,
+      "reviewed_agreement": true
+    },
+    {
+      "id": "PL-20",
+      "majority": "PASS",
+      "verdicts": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "original_label": "PASS",
+      "reviewed_label": "PASS",
+      "original_agreement": true,
+      "reviewed_agreement": true
+    },
+    {
+      "id": "HW-01",
+      "majority": "PASS",
+      "verdicts": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "original_label": "PASS",
+      "reviewed_label": "PASS",
+      "original_agreement": true,
+      "reviewed_agreement": true
+    },
+    {
+      "id": "HW-02",
+      "majority": "FAIL",
+      "verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "original_label": "FAIL",
+      "reviewed_label": "FAIL",
+      "original_agreement": true,
+      "reviewed_agreement": true
+    },
+    {
+      "id": "HW-03",
+      "majority": "PASS",
+      "verdicts": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "original_label": "PASS",
+      "reviewed_label": "PASS",
+      "original_agreement": true,
+      "reviewed_agreement": true
+    },
+    {
+      "id": "HW-04",
+      "majority": "FAIL",
+      "verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "original_label": "FAIL",
+      "reviewed_label": "FAIL",
+      "original_agreement": true,
+      "reviewed_agreement": true
+    },
+    {
+      "id": "HW-05",
+      "majority": "PASS",
+      "verdicts": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "original_label": "PASS",
+      "reviewed_label": "PASS",
+      "original_agreement": true,
+      "reviewed_agreement": true
+    },
+    {
+      "id": "HW-06",
+      "majority": "FAIL",
+      "verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "original_label": "FAIL",
+      "reviewed_label": "FAIL",
+      "original_agreement": true,
+      "reviewed_agreement": true
+    },
+    {
+      "id": "HW-07",
+      "majority": "PASS",
+      "verdicts": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "original_label": "PASS",
+      "reviewed_label": "PASS",
+      "original_agreement": true,
+      "reviewed_agreement": true
+    },
+    {
+      "id": "HW-08",
+      "majority": "FAIL",
+      "verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "original_label": "FAIL",
+      "reviewed_label": "FAIL",
+      "original_agreement": true,
+      "reviewed_agreement": true
+    },
+    {
+      "id": "HW-09",
+      "majority": "PASS",
+      "verdicts": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "original_label": "PASS",
+      "reviewed_label": "PASS",
+      "original_agreement": true,
+      "reviewed_agreement": true
+    },
+    {
+      "id": "HW-10",
+      "majority": "FAIL",
+      "verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "original_label": "FAIL",
+      "reviewed_label": "FAIL",
+      "original_agreement": true,
+      "reviewed_agreement": true
+    }
+  ],
+  "followup_judge_report": "reports/calibration-l09_labels-20261126T123028.json",
+  "followup_descriptive_agreement": [
+    30,
+    30
+  ],
+  "followup_note": "This uses the later reviewed reference, so it is descriptive only. The controlled stage-5 comparison uses original commit 4943060 and scores 27/30 versus 29/30."
+}

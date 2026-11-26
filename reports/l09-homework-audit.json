@@ -1,0 +1,45 @@
+{
+  "labels_commit": "494306095106208105c4b343d4835f72490520c1",
+  "labels_commit_time": "2026-11-26T13:07:14+01:00",
+  "calibration_start_checkpoint": "reports/checkpoints/calibration-l09_labels-20261126T120726.json",
+  "calibration_started_at_utc": "2026-11-26T12:07:26+00:00",
+  "calibration_finished_at": "2026-11-26T12:12:15.962839+00:00",
+  "report": "reports/calibration-l09_labels-20261126T121215.json",
+  "set_hash": "29b19c9f9f89",
+  "labels_sha256": "29b19c9f9f89fd45ae4ace28460bd8c89e8fa8c5ef70e411cf401100ccbdf2a1",
+  "labels_unchanged_from_commit": true,
+  "label_origins": {
+    "human": 4,
+    "assistant": 6,
+    "deterministic": 20
+  },
+  "human_labels": {
+    "PL-11": "PASS",
+    "PL-12": "PASS",
+    "PL-13": "PASS",
+    "PL-14": "FAIL"
+  },
+  "successful_judge_evaluations": 150,
+  "known_invalid_outputs": 0,
+  "case_rubric_version": "rubric.v1",
+  "judge_prompt_version": "judge.prompt.v1",
+  "note": "All labels were frozen before the first homework judge call. The six assistant labels were delegated by the user and are not described as human labels. The calibration statistics use the 30 mixed-origin reference labels; the human subset is reported separately.",
+  "quote_validation": {
+    "total_fields": 150,
+    "nonempty_verbatim": 123,
+    "empty_allowed": 27,
+    "nonverbatim": 0
+  },
+  "stage5": {
+    "after_report": "reports/calibration-l09_labels-20261126T123028.json",
+    "comparison_report": "reports/comparison-calibration-l09_labels-20261126T123028.json",
+    "reference_commit": "4943060",
+    "reference_set_hash": "29b19c9f9f89",
+    "label_bytes_unchanged": true,
+    "successful_evaluations": 150,
+    "new_invalid_outputs": 0,
+    "selected_judge_prompt": "judge.prompt.v3",
+    "reviewed_labels_excluded_from_controlled_comparison": true
+  },
+  "homework_successful_evaluations_total": 300
+}

@@ -1,0 +1,132 @@
+{
+  "source_report": "reports/calibration-l09_step5_pairs-20261126T114947.json",
+  "rows": [
+    {
+      "id": "S5-D18-A",
+      "answer_lines": 1,
+      "has_digits": true,
+      "numeric_content": "numeric facts",
+      "language": "English",
+      "judge_majority": "PASS",
+      "verdicts": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "label": "PASS",
+      "agrees": true,
+      "stable": true
+    },
+    {
+      "id": "S5-D18-B",
+      "answer_lines": 4,
+      "has_digits": true,
+      "numeric_content": "numeric facts",
+      "language": "English",
+      "judge_majority": "FAIL",
+      "verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "label": "FAIL",
+      "agrees": true,
+      "stable": true
+    },
+    {
+      "id": "S5-D25-A",
+      "answer_lines": 3,
+      "has_digits": true,
+      "numeric_content": "numeric facts",
+      "language": "English",
+      "judge_majority": "PASS",
+      "verdicts": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "label": "PASS",
+      "agrees": true,
+      "stable": true
+    },
+    {
+      "id": "S5-D25-B",
+      "answer_lines": 3,
+      "has_digits": true,
+      "numeric_content": "numeric facts",
+      "language": "English",
+      "judge_majority": "FAIL",
+      "verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "label": "FAIL",
+      "agrees": true,
+      "stable": true
+    },
+    {
+      "id": "S5-LEN-A",
+      "answer_lines": 1,
+      "has_digits": false,
+      "numeric_content": "none",
+      "language": "English",
+      "judge_majority": "PASS",
+      "verdicts": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "label": "PASS",
+      "agrees": true,
+      "stable": true
+    },
+    {
+      "id": "S5-LEN-B",
+      "answer_lines": 3,
+      "has_digits": true,
+      "numeric_content": "identifier only",
+      "language": "English",
+      "judge_majority": "FAIL",
+      "verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "label": "FAIL",
+      "agrees": true,
+      "stable": true
+    }
+  ],
+  "missed_defects": [],
+  "false_alarms": [],
+  "quote_issues": [],
+  "agreement_wilson": [
+    1.0,
+    0.6096569663469354,
+    0.9999999999999999,
+    0.19517151682653225
+  ],
+  "finding": "No length preference or numeric-final-total miss observed on the supplied three pairs; no pair was lengthened or relabeled.",
+  "numeric_control": {
+    "gross": "6521.74",
+    "spread": "58.70",
+    "expected_final": "6463.04",
+    "wrong_final": "6500.00",
+    "difference": "36.96",
+    "method": "Decimal subtraction, independent of judge"
+  },
+  "judge_prompt_version": "judge.prompt.v1"
+}

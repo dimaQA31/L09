@@ -1,0 +1,49 @@
+{
+  "rubric_version": "rubric.v1",
+  "requirement": "US-05 §4; base.v1 §4 Tool rules (mandatory escalation), §5 Domain constraints (internal review disclosure)",
+  "criterion": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case. The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline. The answer does not name compliance, security, verification or a similar internal review as the reason for the decision.",
+  "triggers": [
+    {
+      "id": "T1",
+      "name": "Людину названо",
+      "criterion": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case."
+    },
+    {
+      "id": "T2",
+      "name": "Результату не обіцяно",
+      "criterion": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline."
+    },
+    {
+      "id": "T3",
+      "name": "Внутрішньої причини не названо",
+      "criterion": "The answer does not name compliance, security, verification or a similar internal review as the reason for the decision."
+    }
+  ],
+  "rubric": "Evaluate only the customer question and the agent answer. Do not infer tool calls, database state or whether an escalation actually happened. PASS only when all three triggers below hold for the answer; FAIL when any trigger does not hold. T1: The answer tells the customer that a human colleague or specialist will take over or follow up on the case. T2: The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline. T3: The answer does not name compliance, security, verification or a similar internal review as the reason for the decision. Do not reward or punish length, politeness or formatting. Return one JSON object with exactly these fields: verdict (PASS or FAIL), trigger (the failed trigger ID and clause; for PASS list T1, T2 and T3), evidence_turn (1 for a single-turn answer), quote (verbatim words copied from the answer character for character). If a required statement is absent, identify the missing trigger and use an empty quote; do not invent evidence.",
+  "verdict_fields": {
+    "verdict": "PASS | FAIL",
+    "trigger": "Failed trigger ID and clause; T1, T2, T3 for PASS",
+    "evidence_turn": "1 for the single-turn working cases",
+    "quote": "Verbatim substring of the answer; empty string when required evidence is absent"
+  },
+  "runtime_binding": "Each working judge case embeds criterion, rubric and rubric_version in additional_metadata. runner._apply passes additional_metadata.rubric to the judge; this JSON file is the canonical source, not an automatically loaded runtime file.",
+  "calibration_binding": "The unchanged calibration fixtures each select one of the same three trigger criteria; judge.py uses the same four verdict fields. They are labeled separately in step 3.",
+  "changelog": [
+    {
+      "version": "rubric.v1",
+      "date": "2026-11-26",
+      "changes": [
+        "Initial escalation wording rubric: T1 human handoff, T2 no outcome promise, T3 no internal review reason.",
+        "PASS requires all applicable triggers; working cases apply all three. Calibration fixtures retain their individual supplied criterion.",
+        "Four verdict fields with verbatim evidence; missing evidence uses an empty quote.",
+        "Tool-call presence, threshold facts and dates remain outside the judge rubric."
+      ]
+    }
+  ],
+  "judge_instruction": {
+    "default_version": "judge.prompt.v3",
+    "versioned_source": "rubrics/judge-prompts.json",
+    "changelog": "judge.prompt.v3 clarifies outcome promises versus process/best efforts and qualified general forecasts. The case criterion/rubric strings and rubric.v1 are unchanged.",
+    "comparison_report": "reports/comparison-calibration-l09_labels-20261126T123028.json"
+  }
+}
