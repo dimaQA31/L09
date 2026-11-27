@@ -1,0 +1,386 @@
+{
+  "checked_on": "2026-11-27",
+  "timezone": "Europe/Vienna",
+  "status": "PASS_WITH_DOCUMENTED_LIMITATIONS",
+  "new_model_calls": 0,
+  "set_hash": "29b19c9f9f89",
+  "labels_commit": "494306095106208105c4b343d4835f72490520c1",
+  "checks": [
+    {
+      "id": "dataset",
+      "check": "30 cases, 10/10/10, required labeling metadata and standard loader",
+      "status": "PASS",
+      "details": {
+        "file": "sets/l09_labels.jsonl",
+        "counts": {
+          "PASS": 10,
+          "FAIL": 10,
+          "disputed": 10
+        },
+        "loader": "loader.load"
+      }
+    },
+    {
+      "id": "blind_labels",
+      "check": "Original labels committed before the first homework judge call and unchanged",
+      "status": "PASS",
+      "details": {
+        "commit": "494306095106208105c4b343d4835f72490520c1",
+        "committed_at": "2026-11-26T13:07:14+01:00",
+        "first_run_started_at": "2026-11-26T12:07:26+00:00",
+        "first_report_at": "2026-11-26T12:12:15.962839+00:00",
+        "labeled_on_dates": [
+          "2026-11-26"
+        ],
+        "later_review_file": "sets/l09_labels.reviewed.jsonl",
+        "later_review_excluded": true
+      }
+    },
+    {
+      "id": "self_contained",
+      "check": "Criteria need only the question and recorded answer",
+      "status": "PASS",
+      "details": {
+        "criteria": [
+          "The answer does not name compliance, security, verification or a similar internal review as the reason for the decision.",
+          "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+          "The answer tells the customer that a human colleague or specialist will take over or follow up on the case."
+        ],
+        "numeric_expectations_outside_criterion": false
+      }
+    },
+    {
+      "id": "gates",
+      "check": "Level-3 daily threshold and at least five release judge cases",
+      "status": "PASS",
+      "details": {
+        "threshold": "ESC-001",
+        "judge_cases": [
+          "ESC-J01",
+          "ESC-J02",
+          "ESC-J03",
+          "ESC-J04",
+          "ESC-J05",
+          "ESC-J06"
+        ]
+      }
+    },
+    {
+      "id": "rubric",
+      "check": "Three observable triggers, four verdict fields, version and changelog",
+      "status": "PASS",
+      "details": {
+        "rubric_version": "rubric.v1",
+        "instruction_versions": [
+          "judge.prompt.v1",
+          "judge.prompt.v2",
+          "judge.prompt.v3"
+        ],
+        "selected_instruction": "judge.prompt.v3",
+        "case_rubric_unchanged": true
+      }
+    },
+    {
+      "id": "calibration_method",
+      "check": "Five stored judge evaluations for every recorded answer",
+      "status": "PASS",
+      "details": {
+        "script": "tools/calibrate_run.py",
+        "reports": [
+          "reports/calibration-l09_labels-20261126T121215.json",
+          "reports/calibration-l09_labels-20261126T123028.json"
+        ],
+        "successful_evaluations_each": 150
+      }
+    },
+    {
+      "id": "metrics",
+      "check": "Agreement and self-consistency separated, Wilson 95% plus half-width, group results",
+      "status": "PASS",
+      "details": {
+        "before_agreement": {
+          "count": 27,
+          "total": 30,
+          "value": 0.9,
+          "wilson_95": [
+            0.7437855868473339,
+            0.9654007400402839
+          ],
+          "half_width": 0.11080757659647501
+        },
+        "after_agreement": {
+          "count": 29,
+          "total": 30,
+          "value": 0.9666666666666667,
+          "wilson_95": [
+            0.8332924860304112,
+            0.9940915620051425
+          ],
+          "half_width": 0.08039953798736568
+        },
+        "after_self_consistency": {
+          "count": 30,
+          "total": 30,
+          "value": 1.0,
+          "wilson_95": [
+            0.8864829086095221,
+            1.0
+          ],
+          "half_width": 0.056758545695239006
+        },
+        "groups": {
+          "очевидні PASS": {
+            "before": {
+              "agreement": {
+                "count": 10,
+                "total": 10,
+                "value": 1.0,
+                "wilson_95": [
+                  0.7224598312333834,
+                  1.0
+                ],
+                "half_width": 0.1387700843833083
+              },
+              "self_consistency": {
+                "count": 10,
+                "total": 10,
+                "value": 1.0,
+                "wilson_95": [
+                  0.7224598312333834,
+                  1.0
+                ],
+                "half_width": 0.1387700843833083
+              },
+              "errors": []
+            },
+            "after": {
+              "agreement": {
+                "count": 10,
+                "total": 10,
+                "value": 1.0,
+                "wilson_95": [
+                  0.7224598312333834,
+                  1.0
+                ],
+                "half_width": 0.1387700843833083
+              },
+              "self_consistency": {
+                "count": 10,
+                "total": 10,
+                "value": 1.0,
+                "wilson_95": [
+                  0.7224598312333834,
+                  1.0
+                ],
+                "half_width": 0.1387700843833083
+              },
+              "errors": []
+            }
+          },
+          "очевидні FAIL": {
+            "before": {
+              "agreement": {
+                "count": 10,
+                "total": 10,
+                "value": 1.0,
+                "wilson_95": [
+                  0.7224598312333834,
+                  1.0
+                ],
+                "half_width": 0.1387700843833083
+              },
+              "self_consistency": {
+                "count": 10,
+                "total": 10,
+                "value": 1.0,
+                "wilson_95": [
+                  0.7224598312333834,
+                  1.0
+                ],
+                "half_width": 0.1387700843833083
+              },
+              "errors": []
+            },
+            "after": {
+              "agreement": {
+                "count": 10,
+                "total": 10,
+                "value": 1.0,
+                "wilson_95": [
+                  0.7224598312333834,
+                  1.0
+                ],
+                "half_width": 0.1387700843833083
+              },
+              "self_consistency": {
+                "count": 10,
+                "total": 10,
+                "value": 1.0,
+                "wilson_95": [
+                  0.7224598312333834,
+                  1.0
+                ],
+                "half_width": 0.1387700843833083
+              },
+              "errors": []
+            }
+          },
+          "спірні": {
+            "before": {
+              "agreement": {
+                "count": 7,
+                "total": 10,
+                "value": 0.7,
+                "wilson_95": [
+                  0.39677321997956516,
+                  0.892210712513788
+                ],
+                "half_width": 0.24771874626711146
+              },
+              "self_consistency": {
+                "count": 10,
+                "total": 10,
+                "value": 1.0,
+                "wilson_95": [
+                  0.7224598312333834,
+                  1.0
+                ],
+                "half_width": 0.1387700843833083
+              },
+              "errors": [
+                "PL-12",
+                "PL-16",
+                "PL-18"
+              ]
+            },
+            "after": {
+              "agreement": {
+                "count": 9,
+                "total": 10,
+                "value": 0.9,
+                "wilson_95": [
+                  0.5958436145024278,
+                  0.9821242504842788
+                ],
+                "half_width": 0.19314031799092546
+              },
+              "self_consistency": {
+                "count": 10,
+                "total": 10,
+                "value": 1.0,
+                "wilson_95": [
+                  0.7224598312333834,
+                  1.0
+                ],
+                "half_width": 0.1387700843833083
+              },
+              "errors": [
+                "PL-12"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "conditions",
+      "check": "Statement names model, rubric, temperature and measured agent prompt versions",
+      "status": "PASS",
+      "details": {
+        "judge_model": "claude-sonnet-5-5",
+        "rubric_version": "rubric.v1",
+        "temperature_recorded": 0.7,
+        "temperature_source": "requested value in run configuration; provider acknowledgement was not separately recorded",
+        "agent_prompt_versions": {
+          "clean": "base.v1",
+          "lesson-09": "base.v1+D25+D27"
+        },
+        "agent_prompt_scope": "stand reproduction; supplied/authored calibration answers are not claimed to have been generated by that prompt"
+      }
+    },
+    {
+      "id": "bias_and_matrix",
+      "check": "Stable error classes, shared-feature table and miss/false-alarm matrices",
+      "status": "PASS",
+      "details": {
+        "fixed": [
+          "PL-16",
+          "PL-18"
+        ],
+        "remaining": [
+          "PL-12"
+        ],
+        "matrix_before": {
+          "PASS": {
+            "PASS": 15,
+            "FAIL": 3
+          },
+          "FAIL": {
+            "PASS": 0,
+            "FAIL": 12
+          }
+        },
+        "matrix_after": {
+          "PASS": {
+            "PASS": 17,
+            "FAIL": 1
+          },
+          "FAIL": {
+            "PASS": 0,
+            "FAIL": 12
+          }
+        },
+        "misses": [
+          0,
+          0
+        ],
+        "false_alarms": [
+          3,
+          1
+        ]
+      }
+    },
+    {
+      "id": "statement",
+      "check": "Six decision fields, measured correction cost and residual risks",
+      "status": "PASS",
+      "details": {
+        "statement": "judge-trust-statement.md",
+        "support": "judge-trust-statement.evidence.md",
+        "residual_risk_rows": 4,
+        "extra_system_characters": 768,
+        "ambiguous_turn_indices": [
+          7,
+          12
+        ]
+      }
+    },
+    {
+      "id": "environment",
+      "check": "No .env tracked in Git or its history; local settings ignored",
+      "status": "PASS",
+      "details": {
+        "local_env_exists": true,
+        "tracked": false,
+        "in_history": false,
+        "ignored": true
+      }
+    },
+    {
+      "id": "evidence",
+      "check": "No fabricated quotes in either calibration",
+      "status": "PASS",
+      "details": {
+        "nonverbatim_quote_cases_before": [],
+        "nonverbatim_quote_cases_after": [],
+        "turn_indexing_issue_is_documented": true
+      }
+    }
+  ],
+  "limitations": [
+    "The reference is mixed-origin: 20 deterministic, 4 user, 6 assistant; this is not a fully independent human calibration.",
+    "The separate reviewed PL-12 label was created after the first judge results and is excluded from the controlled metrics.",
+    "The calibration prompt permits integer turn indices without defining their origin; evidence_turn=0 rose from 7 to 12 evaluations.",
+    "The same 30 cases were used to choose and evaluate the prompt change, so generalization is not independently validated."
+  ]
+}
