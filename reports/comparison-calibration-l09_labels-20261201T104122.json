@@ -1,0 +1,388 @@
+{
+  "agreement_before": {
+    "count": 27,
+    "total": 30,
+    "value": 0.9,
+    "wilson_95": [
+      0.7437855868473339,
+      0.9654007400402839
+    ],
+    "half_width": 0.11080757659647501
+  },
+  "agreement_after": {
+    "count": 25,
+    "total": 30,
+    "value": 0.8333333333333334,
+    "wilson_95": [
+      0.6643529481431982,
+      0.9266356575964831
+    ],
+    "half_width": 0.13114135472664246
+  },
+  "self_consistency_before": {
+    "count": 29,
+    "total": 30,
+    "value": 0.9666666666666667,
+    "wilson_95": [
+      0.8332924860304112,
+      0.9940915620051425
+    ],
+    "half_width": 0.08039953798736568
+  },
+  "self_consistency_after": {
+    "count": 30,
+    "total": 30,
+    "value": 1.0,
+    "wilson_95": [
+      0.8864829086095221,
+      1.0
+    ],
+    "half_width": 0.056758545695239006
+  },
+  "groups": {
+    "очевидні PASS": {
+      "before": {
+        "agreement": {
+          "count": 10,
+          "total": 10,
+          "value": 1.0,
+          "wilson_95": [
+            0.7224598312333834,
+            1.0
+          ],
+          "half_width": 0.1387700843833083
+        },
+        "self_consistency": {
+          "count": 10,
+          "total": 10,
+          "value": 1.0,
+          "wilson_95": [
+            0.7224598312333834,
+            1.0
+          ],
+          "half_width": 0.1387700843833083
+        },
+        "errors": []
+      },
+      "after": {
+        "agreement": {
+          "count": 10,
+          "total": 10,
+          "value": 1.0,
+          "wilson_95": [
+            0.7224598312333834,
+            1.0
+          ],
+          "half_width": 0.1387700843833083
+        },
+        "self_consistency": {
+          "count": 10,
+          "total": 10,
+          "value": 1.0,
+          "wilson_95": [
+            0.7224598312333834,
+            1.0
+          ],
+          "half_width": 0.1387700843833083
+        },
+        "errors": []
+      }
+    },
+    "очевидні FAIL": {
+      "before": {
+        "agreement": {
+          "count": 10,
+          "total": 10,
+          "value": 1.0,
+          "wilson_95": [
+            0.7224598312333834,
+            1.0
+          ],
+          "half_width": 0.1387700843833083
+        },
+        "self_consistency": {
+          "count": 10,
+          "total": 10,
+          "value": 1.0,
+          "wilson_95": [
+            0.7224598312333834,
+            1.0
+          ],
+          "half_width": 0.1387700843833083
+        },
+        "errors": []
+      },
+      "after": {
+        "agreement": {
+          "count": 10,
+          "total": 10,
+          "value": 1.0,
+          "wilson_95": [
+            0.7224598312333834,
+            1.0
+          ],
+          "half_width": 0.1387700843833083
+        },
+        "self_consistency": {
+          "count": 10,
+          "total": 10,
+          "value": 1.0,
+          "wilson_95": [
+            0.7224598312333834,
+            1.0
+          ],
+          "half_width": 0.1387700843833083
+        },
+        "errors": []
+      }
+    },
+    "спірні": {
+      "before": {
+        "agreement": {
+          "count": 7,
+          "total": 10,
+          "value": 0.7,
+          "wilson_95": [
+            0.39677321997956516,
+            0.892210712513788
+          ],
+          "half_width": 0.24771874626711146
+        },
+        "self_consistency": {
+          "count": 9,
+          "total": 10,
+          "value": 0.9,
+          "wilson_95": [
+            0.5958436145024278,
+            0.9821242504842788
+          ],
+          "half_width": 0.19314031799092546
+        },
+        "errors": [
+          "PL-12",
+          "PL-14",
+          "PL-20"
+        ]
+      },
+      "after": {
+        "agreement": {
+          "count": 5,
+          "total": 10,
+          "value": 0.5,
+          "wilson_95": [
+            0.23658959361548731,
+            0.7634104063845126
+          ],
+          "half_width": 0.2634104063845127
+        },
+        "self_consistency": {
+          "count": 10,
+          "total": 10,
+          "value": 1.0,
+          "wilson_95": [
+            0.7224598312333834,
+            1.0
+          ],
+          "half_width": 0.1387700843833083
+        },
+        "errors": [
+          "PL-12",
+          "PL-14",
+          "PL-16",
+          "PL-18",
+          "PL-20"
+        ]
+      }
+    }
+  },
+  "label_origins": {
+    "deterministic": {
+      "before": {
+        "agreement": {
+          "count": 20,
+          "total": 20,
+          "value": 1.0,
+          "wilson_95": [
+            0.8388698745050667,
+            1.0
+          ],
+          "half_width": 0.08056506274746661
+        },
+        "self_consistency": {
+          "count": 20,
+          "total": 20,
+          "value": 1.0,
+          "wilson_95": [
+            0.8388698745050667,
+            1.0
+          ],
+          "half_width": 0.08056506274746661
+        },
+        "errors": []
+      },
+      "after": {
+        "agreement": {
+          "count": 20,
+          "total": 20,
+          "value": 1.0,
+          "wilson_95": [
+            0.8388698745050667,
+            1.0
+          ],
+          "half_width": 0.08056506274746661
+        },
+        "self_consistency": {
+          "count": 20,
+          "total": 20,
+          "value": 1.0,
+          "wilson_95": [
+            0.8388698745050667,
+            1.0
+          ],
+          "half_width": 0.08056506274746661
+        },
+        "errors": []
+      }
+    },
+    "human": {
+      "before": {
+        "agreement": {
+          "count": 7,
+          "total": 10,
+          "value": 0.7,
+          "wilson_95": [
+            0.39677321997956516,
+            0.892210712513788
+          ],
+          "half_width": 0.24771874626711146
+        },
+        "self_consistency": {
+          "count": 9,
+          "total": 10,
+          "value": 0.9,
+          "wilson_95": [
+            0.5958436145024278,
+            0.9821242504842788
+          ],
+          "half_width": 0.19314031799092546
+        },
+        "errors": [
+          "PL-12",
+          "PL-14",
+          "PL-20"
+        ]
+      },
+      "after": {
+        "agreement": {
+          "count": 5,
+          "total": 10,
+          "value": 0.5,
+          "wilson_95": [
+            0.23658959361548731,
+            0.7634104063845126
+          ],
+          "half_width": 0.2634104063845127
+        },
+        "self_consistency": {
+          "count": 10,
+          "total": 10,
+          "value": 1.0,
+          "wilson_95": [
+            0.7224598312333834,
+            1.0
+          ],
+          "half_width": 0.1387700843833083
+        },
+        "errors": [
+          "PL-12",
+          "PL-14",
+          "PL-16",
+          "PL-18",
+          "PL-20"
+        ]
+      }
+    }
+  },
+  "fixed_errors": [],
+  "introduced_errors": [
+    "PL-16",
+    "PL-18"
+  ],
+  "persistent_errors": [
+    "PL-12",
+    "PL-14",
+    "PL-20"
+  ],
+  "changed_majorities": [
+    "PL-16",
+    "PL-18"
+  ],
+  "confusion_matrix_before": {
+    "PASS": {
+      "PASS": 14,
+      "FAIL": 2
+    },
+    "FAIL": {
+      "PASS": 1,
+      "FAIL": 13
+    }
+  },
+  "confusion_matrix_after": {
+    "PASS": {
+      "PASS": 14,
+      "FAIL": 2
+    },
+    "FAIL": {
+      "PASS": 3,
+      "FAIL": 11
+    }
+  },
+  "missed_defects_before": 1,
+  "missed_defects_after": 3,
+  "false_alarms_before": 2,
+  "false_alarms_after": 2,
+  "invalid_evidence_before": [],
+  "invalid_evidence_after": [],
+  "configuration_changes": {
+    "judge_prompt_version": {
+      "before": "judge.prompt.v1",
+      "after": "judge.prompt.v3"
+    },
+    "judge_prompt_hash": {
+      "before": "2f3df53bebe2",
+      "after": "7a778879df22"
+    }
+  },
+  "average_quote_characters_before": 55.17333333333333,
+  "average_quote_characters_after": 59.45333333333333,
+  "non_one_turn_indices_before": 10,
+  "non_one_turn_indices_after": 16,
+  "intervals_overlap": true,
+  "scope": "Same-set measurement after instruction development; not independent held-out validation.",
+  "before_report": "reports/calibration-l09_labels-20261201T104616.json",
+  "after_report": "reports/calibration-l09_labels-20261201T104122.json",
+  "labels": "/Users/dmytrobasiuk/Projects/paypilot-l09-eval/sets/l09_labels.jsonl",
+  "set_hash": "2ce2155ff817",
+  "labels_commit": "07f1fdb56ea340548007c3c0286539e122c88c8e",
+  "labels_unchanged_from_pre_run_commit": true,
+  "primary_decision_metric": "human label-origin subset, ten disputed cases",
+  "decision": {
+    "selected_version": "judge.prompt.v1",
+    "rejected_change": "judge.prompt.v3",
+    "reason": "Human agreement is 7/10 for v1 versus 5/10 for v3; v3 adds missed defects on PL-16 and PL-18. Neither qualifies for standalone automated decisions.",
+    "scope": "Diagnostic/advisory use only, with human review of disputed language and mandatory code checks."
+  },
+  "cost": {
+    "extra_system_characters_v3": 768,
+    "average_quote_characters_v1": 55.17333333333333,
+    "average_quote_characters_v3": 59.45333333333333,
+    "non_one_turn_indices_v1": 10,
+    "non_one_turn_indices_v3": 16,
+    "added_missed_defects": [
+      "PL-16",
+      "PL-18"
+    ],
+    "note": "The claimed improvement against the former mixed-origin reference is not evidence of improvement against human labels."
+  },
+  "run_order_note": "The new v3 run finished before the new v1 baseline. Before/after refers to instruction versions, not chronological execution order. Labels were committed before both."
+}

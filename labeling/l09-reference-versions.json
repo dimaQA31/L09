@@ -1,0 +1,53 @@
+{
+  "purpose": "Keep reference versions and their reports distinct; re-annotation changes the reference, not the measured judge instruction.",
+  "references": [
+    {
+      "version": "laboratory-20261126",
+      "file": "sets/l09_labels.laboratory.jsonl",
+      "labels_commit": "aa05605",
+      "set_hash": "73181e6d7b44",
+      "scope": "Historical 12-case laboratory reference."
+    },
+    {
+      "version": "mixed-origin-20261126",
+      "file": "sets/l09_labels.mixed-origin.jsonl",
+      "labels_commit": "4943060",
+      "set_hash": "29b19c9f9f89",
+      "label_origins": {
+        "human": 4,
+        "assistant": 6,
+        "deterministic": 20
+      },
+      "reports": [
+        "reports/calibration-l09_labels-20261126T121215.json",
+        "reports/calibration-l09_labels-20261126T123028.json"
+      ],
+      "analysis_example": "python3 tools/analyze_calibration.py reports/calibration-l09_labels-20261126T123028.json --labels sets/l09_labels.mixed-origin.jsonl"
+    },
+    {
+      "version": "assisted-posthoc-review-20261126",
+      "file": "sets/l09_labels.reviewed.jsonl",
+      "labels_commit": "2a14471",
+      "set_hash": "3fdde820ded0",
+      "scope": "Post-calibration review, not a blind calibration reference."
+    },
+    {
+      "version": "human-reannotation-20261201",
+      "file": "sets/l09_labels.jsonl",
+      "labels_commit": "07f1fdb56ea340548007c3c0286539e122c88c8e",
+      "set_hash": "2ce2155ff817",
+      "label_origins": {
+        "human": 10,
+        "assistant": 0,
+        "deterministic": 20
+      },
+      "historical_judge_exposure_disclosed": true,
+      "reports": [
+        "reports/calibration-l09_labels-20261201T104616.json",
+        "reports/calibration-l09_labels-20261201T104122.json"
+      ],
+      "scope": "All ten disputed labels explicitly provided by user before the new run.",
+      "comparison_report": "reports/comparison-calibration-l09_labels-20261201T104122.json"
+    }
+  ]
+}

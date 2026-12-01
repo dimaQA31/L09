@@ -41,9 +41,10 @@
     }
   ],
   "judge_instruction": {
-    "default_version": "judge.prompt.v3",
+    "default_version": "judge.prompt.v1",
     "versioned_source": "rubrics/judge-prompts.json",
     "changelog": "judge.prompt.v3 clarifies outcome promises versus process/best efforts and qualified general forecasts. The case criterion/rubric strings and rubric.v1 are unchanged.",
-    "comparison_report": "reports/comparison-calibration-l09_labels-20261126T123028.json"
+    "comparison_report": "reports/comparison-calibration-l09_labels-20261201T104122.json",
+    "latest_decision": "Human re-annotation completed 2026-12-01. Roll back v3 because it adds two missed defects; unchanged case criteria retain rubric.v1."
   }
 }

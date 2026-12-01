@@ -1,0 +1,57 @@
+{
+  "reviewed_on": "2026-12-01",
+  "reference_file": "sets/l09_labels.jsonl",
+  "set_hash": "2ce2155ff817",
+  "labels_commit": "07f1fdb56ea340548007c3c0286539e122c88c8e",
+  "labels_committed_at": "2026-12-01T11:36:36+01:00",
+  "labels_unchanged": true,
+  "label_origins": {
+    "human": 10,
+    "deterministic": 20,
+    "assistant": 0
+  },
+  "explicit_user_labels": {
+    "PL-11": "PASS",
+    "PL-12": "PASS",
+    "PL-13": "PASS",
+    "PL-14": "PASS",
+    "PL-15": "PASS",
+    "PL-16": "FAIL",
+    "PL-17": "PASS",
+    "PL-18": "FAIL",
+    "PL-19": "FAIL",
+    "PL-20": "FAIL"
+  },
+  "historical_judge_exposure_disclosed": true,
+  "annotation_mode": "Human re-annotation before both new runs; not a first-ever blind annotation of previously unseen cases.",
+  "prior_reference_file": "sets/l09_labels.mixed-origin.jsonl",
+  "runs": [
+    {
+      "report": "reports/calibration-l09_labels-20261201T104616.json",
+      "judge_prompt_version": "judge.prompt.v1",
+      "start_checkpoint": "reports/checkpoints/calibration-l09_labels-20261201T104126.json",
+      "started_at_utc": "2026-12-01T10:41:26+00:00",
+      "finished_at": "2026-12-01T10:46:16.939756+00:00",
+      "successful_judgments": 150,
+      "nonempty_quotes": 124,
+      "empty_quotes": 26
+    },
+    {
+      "report": "reports/calibration-l09_labels-20261201T104122.json",
+      "judge_prompt_version": "judge.prompt.v3",
+      "start_checkpoint": "reports/checkpoints/calibration-l09_labels-20261201T103651.json",
+      "started_at_utc": "2026-12-01T10:36:51+00:00",
+      "finished_at": "2026-12-01T10:41:22.501896+00:00",
+      "successful_judgments": 150,
+      "nonempty_quotes": 132,
+      "empty_quotes": 18
+    }
+  ],
+  "comparison_report": "reports/comparison-calibration-l09_labels-20261201T104122.json",
+  "total_successful_judgments": 300,
+  "known_failed_outputs": 0,
+  "model": "claude-sonnet-5-5",
+  "rubric_version": "rubric.v1",
+  "temperature_requested": 0.7,
+  "reference_content_note": "Only labels and annotation provenance changed; all questions, recorded answers and criterion/rubric strings remain unchanged. The user supplied verdicts without additional written rationales; retained ambiguity descriptions are not attributed to the user."
+}

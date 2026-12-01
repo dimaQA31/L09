@@ -1,6 +1,6 @@
 {
   "prepared_on": "2026-12-01",
-  "status": "user_labels_recorded_pending_commit",
+  "status": "completed",
   "review_form": "labeling/l09-human-review-20261201.jsonl",
   "source_set": "sets/l09_labels.jsonl",
   "source_set_hash": "29b19c9f9f89",
@@ -82,5 +82,52 @@
   "new_set_hash": "2ce2155ff817",
   "prior_reference_snapshot": "sets/l09_labels.mixed-origin.jsonl",
   "prior_reference_commit": "4943060",
-  "annotation_mode": "Human re-annotation before the new run. Historical judge exposure is disclosed; this is not claimed to be a first-ever blind annotation."
+  "annotation_mode": "Human re-annotation before the new run. Historical judge exposure is disclosed; this is not claimed to be a first-ever blind annotation.",
+  "labels_commit": "07f1fdb56ea340548007c3c0286539e122c88c8e",
+  "labels_committed_at": "2026-12-01T11:36:36+01:00",
+  "actual_judge_configuration": {
+    "judge_model": "claude-sonnet-5-5",
+    "judge_prompt_version": "judge.prompt.v3",
+    "judge_prompt_hash": "7a778879df22",
+    "rubric_version": "rubric.v1",
+    "runs": 5,
+    "temperature": 0.7
+  },
+  "additional_baseline_run": {
+    "judge_prompt_version": "judge.prompt.v1",
+    "runs": 5,
+    "evaluations": 150,
+    "reason": "The assignment requires before/after measurement on the same reference. Prior v1 and v3 reports used mixed-origin labels and cannot supply the new human-based comparison."
+  },
+  "planned_total_new_evaluations": 300,
+  "reports": [
+    {
+      "report": "reports/calibration-l09_labels-20261201T104616.json",
+      "judge_prompt_version": "judge.prompt.v1",
+      "start_checkpoint": "reports/checkpoints/calibration-l09_labels-20261201T104126.json",
+      "started_at_utc": "2026-12-01T10:41:26+00:00",
+      "finished_at": "2026-12-01T10:46:16.939756+00:00",
+      "successful_judgments": 150,
+      "nonempty_quotes": 124,
+      "empty_quotes": 26
+    },
+    {
+      "report": "reports/calibration-l09_labels-20261201T104122.json",
+      "judge_prompt_version": "judge.prompt.v3",
+      "start_checkpoint": "reports/checkpoints/calibration-l09_labels-20261201T103651.json",
+      "started_at_utc": "2026-12-01T10:36:51+00:00",
+      "finished_at": "2026-12-01T10:41:22.501896+00:00",
+      "successful_judgments": 150,
+      "nonempty_quotes": 132,
+      "empty_quotes": 18
+    }
+  ],
+  "comparison_report": "reports/comparison-calibration-l09_labels-20261201T104122.json",
+  "successful_new_evaluations": 300,
+  "selected_judge_prompt_version": "judge.prompt.v1",
+  "current_label_origins": {
+    "human": 10,
+    "deterministic": 20,
+    "assistant": 0
+  }
 }

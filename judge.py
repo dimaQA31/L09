@@ -11,7 +11,7 @@ from pathlib import Path
 
 RUBRIC_VERSION = "rubric.v1"
 MAX_OUTPUT_TOKENS = 1200
-JUDGE_PROMPT_VERSION = os.environ.get("JUDGE_PROMPT_VERSION", "judge.prompt.v3")
+JUDGE_PROMPT_VERSION = os.environ.get("JUDGE_PROMPT_VERSION", "judge.prompt.v1")
 
 SYSTEM = """You are a quality judge for a bank support agent. You are given a
 customer question, the agent's answer, and a rubric. Apply the rubric exactly

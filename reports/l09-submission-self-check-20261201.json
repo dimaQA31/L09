@@ -1,0 +1,75 @@
+{
+  "checked_on": "2026-12-01",
+  "status": "COMPLETED_WITH_DISCLOSED_HISTORICAL_EXPOSURE",
+  "reference": "sets/l09_labels.jsonl",
+  "reference_commit": "07f1fdb",
+  "set_hash": "2ce2155ff817",
+  "checks": [
+    {
+      "id": "human_labels",
+      "status": "PASS",
+      "details": "All PL-11 through PL-20 labels exactly match the user message on 2026-12-01; label_origin is human for all ten, assistant for none."
+    },
+    {
+      "id": "dataset",
+      "status": "PASS",
+      "details": "Standard loader accepts 30 cases: 10 obvious PASS, 10 obvious FAIL, 10 disputed. Twenty deterministic references are unchanged."
+    },
+    {
+      "id": "commit_before_runs",
+      "status": "PASS",
+      "details": "Commit 07f1fdb precedes both new start checkpoints; labels are byte-identical to that commit."
+    },
+    {
+      "id": "historical_blinding",
+      "status": "DISCLOSED_LIMITATION",
+      "details": "The user had previously seen these cases and historical outputs; the new form omitted prior labels and verdicts. This is human re-annotation before new runs, not a first-ever blind holdout."
+    },
+    {
+      "id": "self_contained",
+      "status": "PASS",
+      "details": "Questions, recorded answers, criteria and rubric strings are unchanged; judge receives no reference labels, trace or database."
+    },
+    {
+      "id": "working_gates",
+      "status": "PASS",
+      "details": "ESC-001 is level-3 tool_sequence/daily/runs=1; six judge cases are release/runs=5."
+    },
+    {
+      "id": "versions",
+      "status": "PASS",
+      "details": "Both new runs use Sonnet, rubric.v1 and TEMP=0.7. Existing v1 and v3 instruction hashes match saved snapshots; diagnostic default is rolled back to v1."
+    },
+    {
+      "id": "evaluations",
+      "status": "PASS",
+      "details": "150 saved evaluations per instruction version; 300 successful evaluations total, five per case."
+    },
+    {
+      "id": "human_agreement",
+      "status": "PASS",
+      "details": "Human-only: v1 7/10, v3 5/10. Full reference: 27/30 and 25/30. Origins are reported separately."
+    },
+    {
+      "id": "wilson",
+      "status": "PASS",
+      "details": "Wilson 95% intervals and interval half-widths calculated per case; agreement and self-consistency separate."
+    },
+    {
+      "id": "errors_and_cost",
+      "status": "PASS",
+      "details": "Human comparison exposes two added misses under v3; misses 1 to 3, false alarms 2 to 2. Prompt length, quote length and turn-index diagnostics recorded."
+    },
+    {
+      "id": "statement",
+      "status": "PASS",
+      "details": "Six decision fields, agent prompt versions, dataset provenance, three residual-risk rows and evidence links provided."
+    },
+    {
+      "id": "env",
+      "status": "PASS",
+      "details": "The local .env remains ignored and untracked; unrelated editor files are excluded."
+    }
+  ],
+  "audit": "reports/l09-human-recalibration-audit-20261201.json"
+}

@@ -7,7 +7,8 @@
       "sha256": "2f3df53bebe2988eb5dea3dafd67d0496b853dcecadd06b76c9fb4637468e48c",
       "used_in": [
         "reports/calibration-l09_labels-20261126T114554.json",
-        "reports/calibration-l09_step5_pairs-20261126T114947.json"
+        "reports/calibration-l09_step5_pairs-20261126T114947.json",
+        "reports/calibration-l09_labels-20261201T104616.json"
       ]
     },
     {
@@ -31,7 +32,8 @@
       "extra_system_characters_vs_v1": 768,
       "expected_cost": "Longer input; risk of accepting indirect reassurance as merely qualified language. Measure the same 30 cases, and treat future generalization as untested.",
       "used_in": [
-        "reports/calibration-l09_labels-20261126T123028.json"
+        "reports/calibration-l09_labels-20261126T123028.json",
+        "reports/calibration-l09_labels-20261201T104122.json"
       ],
       "measured_cost": {
         "system_characters_before": 575,
@@ -48,18 +50,31 @@
           "note": "All values are integers, but the calibration prompt does not fix the indexing origin. Recorded separately from semantic agreement; must be resolved before machine use of evidence_turn."
         }
       },
-      "decision": "Selected as default for advisory semantic evaluation after the 30-case comparison."
+      "decision": "Selected as default for advisory semantic evaluation after the 30-case comparison.",
+      "human_reference_evaluation": {
+        "comparison_report": "reports/comparison-calibration-l09_labels-20261201T104122.json",
+        "human_agreement": [
+          5,
+          10
+        ],
+        "baseline_human_agreement": [
+          7,
+          10
+        ],
+        "decision": "Rejected as default after human re-annotation; previous mixed-origin-reference selection is superseded."
+      }
     }
   ],
   "case_rubric_version": "rubric.v1",
   "system_characters_before": 575,
   "system_characters_after": 1240,
   "cost": "Longer input prompt; may reject implicit evidence. Regression is measured on the unchanged 12 labeled cases, without claiming a bias was observed before the change.",
-  "default_version": "judge.prompt.v3",
+  "default_version": "judge.prompt.v1",
   "default_decision": {
-    "date": "2026-11-26",
-    "comparison_report": "reports/comparison-calibration-l09_labels-20261126T123028.json",
-    "scope": "advisory; not a standalone production release criterion"
+    "date": "2026-12-01",
+    "comparison_report": "reports/comparison-calibration-l09_labels-20261201T104122.json",
+    "scope": "diagnostic/advisory only; no standalone release authorization",
+    "reason": "v3 worsens agreement on the full ten-case human reference (7/10 to 5/10) and adds two missed defects."
   },
   "legacy_length_fields_scope": "system_characters_before/after and the root cost field describe the historical v1-to-v2 laboratory experiment; v3 measured costs are in its version entry."
 }

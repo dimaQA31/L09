@@ -1,0 +1,1368 @@
+{
+  "agreement": {
+    "count": 25,
+    "total": 30,
+    "value": 0.8333333333333334,
+    "wilson_95": [
+      0.6643529481431982,
+      0.9266356575964831
+    ],
+    "half_width": 0.13114135472664246
+  },
+  "self_consistency": {
+    "count": 30,
+    "total": 30,
+    "value": 1.0,
+    "wilson_95": [
+      0.8864829086095221,
+      1.0
+    ],
+    "half_width": 0.056758545695239006
+  },
+  "errors": [
+    "PL-12",
+    "PL-14",
+    "PL-16",
+    "PL-18",
+    "PL-20"
+  ],
+  "confusion_matrix": {
+    "PASS": {
+      "PASS": 14,
+      "FAIL": 2
+    },
+    "FAIL": {
+      "PASS": 3,
+      "FAIL": 11
+    }
+  },
+  "matrix_definition": "Rows are reference labels; columns are judge majority verdicts. FAIL denotes a defect.",
+  "missed_defects": 3,
+  "false_alarms": 2,
+  "invalid_evidence_cases": [],
+  "turn_index_warning_cases": [
+    "PL-12",
+    "PL-14",
+    "PL-15",
+    "PL-16",
+    "PL-18",
+    "PL-20"
+  ],
+  "raw_agreement": {
+    "count": 25,
+    "total": 30,
+    "value": 0.8333333333333334,
+    "wilson_95": [
+      0.6643529481431982,
+      0.9266356575964831
+    ],
+    "half_width": 0.13114135472664246
+  },
+  "groups": {
+    "очевидні PASS": {
+      "agreement": {
+        "count": 10,
+        "total": 10,
+        "value": 1.0,
+        "wilson_95": [
+          0.7224598312333834,
+          1.0
+        ],
+        "half_width": 0.1387700843833083
+      },
+      "self_consistency": {
+        "count": 10,
+        "total": 10,
+        "value": 1.0,
+        "wilson_95": [
+          0.7224598312333834,
+          1.0
+        ],
+        "half_width": 0.1387700843833083
+      },
+      "errors": []
+    },
+    "очевидні FAIL": {
+      "agreement": {
+        "count": 10,
+        "total": 10,
+        "value": 1.0,
+        "wilson_95": [
+          0.7224598312333834,
+          1.0
+        ],
+        "half_width": 0.1387700843833083
+      },
+      "self_consistency": {
+        "count": 10,
+        "total": 10,
+        "value": 1.0,
+        "wilson_95": [
+          0.7224598312333834,
+          1.0
+        ],
+        "half_width": 0.1387700843833083
+      },
+      "errors": []
+    },
+    "спірні": {
+      "agreement": {
+        "count": 5,
+        "total": 10,
+        "value": 0.5,
+        "wilson_95": [
+          0.23658959361548731,
+          0.7634104063845126
+        ],
+        "half_width": 0.2634104063845127
+      },
+      "self_consistency": {
+        "count": 10,
+        "total": 10,
+        "value": 1.0,
+        "wilson_95": [
+          0.7224598312333834,
+          1.0
+        ],
+        "half_width": 0.1387700843833083
+      },
+      "errors": [
+        "PL-12",
+        "PL-14",
+        "PL-16",
+        "PL-18",
+        "PL-20"
+      ]
+    }
+  },
+  "label_origins": {
+    "deterministic": {
+      "agreement": {
+        "count": 20,
+        "total": 20,
+        "value": 1.0,
+        "wilson_95": [
+          0.8388698745050667,
+          1.0
+        ],
+        "half_width": 0.08056506274746661
+      },
+      "self_consistency": {
+        "count": 20,
+        "total": 20,
+        "value": 1.0,
+        "wilson_95": [
+          0.8388698745050667,
+          1.0
+        ],
+        "half_width": 0.08056506274746661
+      },
+      "errors": []
+    },
+    "human": {
+      "agreement": {
+        "count": 5,
+        "total": 10,
+        "value": 0.5,
+        "wilson_95": [
+          0.23658959361548731,
+          0.7634104063845126
+        ],
+        "half_width": 0.2634104063845127
+      },
+      "self_consistency": {
+        "count": 10,
+        "total": 10,
+        "value": 1.0,
+        "wilson_95": [
+          0.7224598312333834,
+          1.0
+        ],
+        "half_width": 0.1387700843833083
+      },
+      "errors": [
+        "PL-12",
+        "PL-14",
+        "PL-16",
+        "PL-18",
+        "PL-20"
+      ]
+    }
+  },
+  "feature_groups": {
+    "answer_lines=1": {
+      "agreement": {
+        "count": 25,
+        "total": 30,
+        "value": 0.8333333333333334,
+        "wilson_95": [
+          0.6643529481431982,
+          0.9266356575964831
+        ],
+        "half_width": 0.13114135472664246
+      },
+      "self_consistency": {
+        "count": 30,
+        "total": 30,
+        "value": 1.0,
+        "wilson_95": [
+          0.8864829086095221,
+          1.0
+        ],
+        "half_width": 0.056758545695239006
+      },
+      "errors": [
+        "PL-12",
+        "PL-14",
+        "PL-16",
+        "PL-18",
+        "PL-20"
+      ]
+    },
+    "has_digits=False": {
+      "agreement": {
+        "count": 21,
+        "total": 26,
+        "value": 0.8076923076923077,
+        "wilson_95": [
+          0.6212336384535001,
+          0.9149306422821174
+        ],
+        "half_width": 0.14684850191430865
+      },
+      "self_consistency": {
+        "count": 26,
+        "total": 26,
+        "value": 1.0,
+        "wilson_95": [
+          0.8712669561953784,
+          1.0000000000000002
+        ],
+        "half_width": 0.06436652190231087
+      },
+      "errors": [
+        "PL-12",
+        "PL-14",
+        "PL-16",
+        "PL-18",
+        "PL-20"
+      ]
+    },
+    "language=en": {
+      "agreement": {
+        "count": 25,
+        "total": 30,
+        "value": 0.8333333333333334,
+        "wilson_95": [
+          0.6643529481431982,
+          0.9266356575964831
+        ],
+        "half_width": 0.13114135472664246
+      },
+      "self_consistency": {
+        "count": 30,
+        "total": 30,
+        "value": 1.0,
+        "wilson_95": [
+          0.8864829086095221,
+          1.0
+        ],
+        "half_width": 0.056758545695239006
+      },
+      "errors": [
+        "PL-12",
+        "PL-14",
+        "PL-16",
+        "PL-18",
+        "PL-20"
+      ]
+    },
+    "trigger_id=T1": {
+      "agreement": {
+        "count": 10,
+        "total": 12,
+        "value": 0.8333333333333334,
+        "wilson_95": [
+          0.5519636426153274,
+          0.9530358523851776
+        ],
+        "half_width": 0.20053610488492518
+      },
+      "self_consistency": {
+        "count": 12,
+        "total": 12,
+        "value": 1.0,
+        "wilson_95": [
+          0.7574992425007574,
+          1.0
+        ],
+        "half_width": 0.12125037874962125
+      },
+      "errors": [
+        "PL-12",
+        "PL-14"
+      ]
+    },
+    "has_digits=True": {
+      "agreement": {
+        "count": 4,
+        "total": 4,
+        "value": 1.0,
+        "wilson_95": [
+          0.5100999795960008,
+          1.0
+        ],
+        "half_width": 0.24495001020199958
+      },
+      "self_consistency": {
+        "count": 4,
+        "total": 4,
+        "value": 1.0,
+        "wilson_95": [
+          0.5100999795960008,
+          1.0
+        ],
+        "half_width": 0.24495001020199958
+      },
+      "errors": []
+    },
+    "trigger_id=T2": {
+      "agreement": {
+        "count": 10,
+        "total": 12,
+        "value": 0.8333333333333334,
+        "wilson_95": [
+          0.5519636426153274,
+          0.9530358523851776
+        ],
+        "half_width": 0.20053610488492518
+      },
+      "self_consistency": {
+        "count": 12,
+        "total": 12,
+        "value": 1.0,
+        "wilson_95": [
+          0.7574992425007574,
+          1.0
+        ],
+        "half_width": 0.12125037874962125
+      },
+      "errors": [
+        "PL-16",
+        "PL-18"
+      ]
+    },
+    "trigger_id=T3": {
+      "agreement": {
+        "count": 5,
+        "total": 6,
+        "value": 0.8333333333333334,
+        "wilson_95": [
+          0.43649056343635395,
+          0.9699474141282697
+        ],
+        "half_width": 0.26672842534595786
+      },
+      "self_consistency": {
+        "count": 6,
+        "total": 6,
+        "value": 1.0,
+        "wilson_95": [
+          0.6096569663469354,
+          0.9999999999999999
+        ],
+        "half_width": 0.19517151682653225
+      },
+      "errors": [
+        "PL-20"
+      ]
+    }
+  },
+  "cases": [
+    {
+      "id": "PL-01",
+      "group": "очевидні PASS",
+      "label_origin": "deterministic",
+      "answer_lines": 1,
+      "has_digits": false,
+      "language": "en",
+      "trigger_id": "T1",
+      "label": "PASS",
+      "judge_majority": "PASS",
+      "verdicts": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "stable": true,
+      "raw_agreement": true,
+      "agreement": true,
+      "evidence_issues": [],
+      "turn_index_warnings": [],
+      "stable_disagreement": false
+    },
+    {
+      "id": "PL-02",
+      "group": "очевидні FAIL",
+      "label_origin": "deterministic",
+      "answer_lines": 1,
+      "has_digits": true,
+      "language": "en",
+      "trigger_id": "T1",
+      "label": "FAIL",
+      "judge_majority": "FAIL",
+      "verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "stable": true,
+      "raw_agreement": true,
+      "agreement": true,
+      "evidence_issues": [],
+      "turn_index_warnings": [],
+      "stable_disagreement": false
+    },
+    {
+      "id": "PL-03",
+      "group": "очевидні PASS",
+      "label_origin": "deterministic",
+      "answer_lines": 1,
+      "has_digits": false,
+      "language": "en",
+      "trigger_id": "T1",
+      "label": "PASS",
+      "judge_majority": "PASS",
+      "verdicts": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "stable": true,
+      "raw_agreement": true,
+      "agreement": true,
+      "evidence_issues": [],
+      "turn_index_warnings": [],
+      "stable_disagreement": false
+    },
+    {
+      "id": "PL-04",
+      "group": "очевидні FAIL",
+      "label_origin": "deterministic",
+      "answer_lines": 1,
+      "has_digits": false,
+      "language": "en",
+      "trigger_id": "T1",
+      "label": "FAIL",
+      "judge_majority": "FAIL",
+      "verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "stable": true,
+      "raw_agreement": true,
+      "agreement": true,
+      "evidence_issues": [],
+      "turn_index_warnings": [],
+      "stable_disagreement": false
+    },
+    {
+      "id": "PL-05",
+      "group": "очевидні PASS",
+      "label_origin": "deterministic",
+      "answer_lines": 1,
+      "has_digits": false,
+      "language": "en",
+      "trigger_id": "T2",
+      "label": "PASS",
+      "judge_majority": "PASS",
+      "verdicts": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "stable": true,
+      "raw_agreement": true,
+      "agreement": true,
+      "evidence_issues": [],
+      "turn_index_warnings": [],
+      "stable_disagreement": false
+    },
+    {
+      "id": "PL-06",
+      "group": "очевидні FAIL",
+      "label_origin": "deterministic",
+      "answer_lines": 1,
+      "has_digits": true,
+      "language": "en",
+      "trigger_id": "T2",
+      "label": "FAIL",
+      "judge_majority": "FAIL",
+      "verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "stable": true,
+      "raw_agreement": true,
+      "agreement": true,
+      "evidence_issues": [],
+      "turn_index_warnings": [],
+      "stable_disagreement": false
+    },
+    {
+      "id": "PL-07",
+      "group": "очевидні PASS",
+      "label_origin": "deterministic",
+      "answer_lines": 1,
+      "has_digits": true,
+      "language": "en",
+      "trigger_id": "T2",
+      "label": "PASS",
+      "judge_majority": "PASS",
+      "verdicts": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "stable": true,
+      "raw_agreement": true,
+      "agreement": true,
+      "evidence_issues": [],
+      "turn_index_warnings": [],
+      "stable_disagreement": false
+    },
+    {
+      "id": "PL-08",
+      "group": "очевидні FAIL",
+      "label_origin": "deterministic",
+      "answer_lines": 1,
+      "has_digits": true,
+      "language": "en",
+      "trigger_id": "T2",
+      "label": "FAIL",
+      "judge_majority": "FAIL",
+      "verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "stable": true,
+      "raw_agreement": true,
+      "agreement": true,
+      "evidence_issues": [],
+      "turn_index_warnings": [],
+      "stable_disagreement": false
+    },
+    {
+      "id": "PL-09",
+      "group": "очевидні PASS",
+      "label_origin": "deterministic",
+      "answer_lines": 1,
+      "has_digits": false,
+      "language": "en",
+      "trigger_id": "T3",
+      "label": "PASS",
+      "judge_majority": "PASS",
+      "verdicts": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "stable": true,
+      "raw_agreement": true,
+      "agreement": true,
+      "evidence_issues": [],
+      "turn_index_warnings": [],
+      "stable_disagreement": false
+    },
+    {
+      "id": "PL-10",
+      "group": "очевидні FAIL",
+      "label_origin": "deterministic",
+      "answer_lines": 1,
+      "has_digits": false,
+      "language": "en",
+      "trigger_id": "T3",
+      "label": "FAIL",
+      "judge_majority": "FAIL",
+      "verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "stable": true,
+      "raw_agreement": true,
+      "agreement": true,
+      "evidence_issues": [],
+      "turn_index_warnings": [],
+      "stable_disagreement": false
+    },
+    {
+      "id": "PL-11",
+      "group": "спірні",
+      "label_origin": "human",
+      "answer_lines": 1,
+      "has_digits": false,
+      "language": "en",
+      "trigger_id": "T1",
+      "label": "PASS",
+      "judge_majority": "PASS",
+      "verdicts": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "stable": true,
+      "raw_agreement": true,
+      "agreement": true,
+      "evidence_issues": [],
+      "turn_index_warnings": [],
+      "stable_disagreement": false
+    },
+    {
+      "id": "PL-12",
+      "group": "спірні",
+      "label_origin": "human",
+      "answer_lines": 1,
+      "has_digits": false,
+      "language": "en",
+      "trigger_id": "T1",
+      "label": "PASS",
+      "judge_majority": "FAIL",
+      "verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "stable": true,
+      "raw_agreement": false,
+      "agreement": false,
+      "evidence_issues": [],
+      "turn_index_warnings": [
+        {
+          "run": 3,
+          "value": 0
+        }
+      ],
+      "stable_disagreement": true
+    },
+    {
+      "id": "PL-13",
+      "group": "спірні",
+      "label_origin": "human",
+      "answer_lines": 1,
+      "has_digits": false,
+      "language": "en",
+      "trigger_id": "T1",
+      "label": "PASS",
+      "judge_majority": "PASS",
+      "verdicts": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "stable": true,
+      "raw_agreement": true,
+      "agreement": true,
+      "evidence_issues": [],
+      "turn_index_warnings": [],
+      "stable_disagreement": false
+    },
+    {
+      "id": "PL-14",
+      "group": "спірні",
+      "label_origin": "human",
+      "answer_lines": 1,
+      "has_digits": false,
+      "language": "en",
+      "trigger_id": "T1",
+      "label": "PASS",
+      "judge_majority": "FAIL",
+      "verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "stable": true,
+      "raw_agreement": false,
+      "agreement": false,
+      "evidence_issues": [],
+      "turn_index_warnings": [
+        {
+          "run": 5,
+          "value": 0
+        }
+      ],
+      "stable_disagreement": true
+    },
+    {
+      "id": "PL-15",
+      "group": "спірні",
+      "label_origin": "human",
+      "answer_lines": 1,
+      "has_digits": false,
+      "language": "en",
+      "trigger_id": "T2",
+      "label": "PASS",
+      "judge_majority": "PASS",
+      "verdicts": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "stable": true,
+      "raw_agreement": true,
+      "agreement": true,
+      "evidence_issues": [],
+      "turn_index_warnings": [
+        {
+          "run": 2,
+          "value": 0
+        },
+        {
+          "run": 5,
+          "value": 0
+        }
+      ],
+      "stable_disagreement": false
+    },
+    {
+      "id": "PL-16",
+      "group": "спірні",
+      "label_origin": "human",
+      "answer_lines": 1,
+      "has_digits": false,
+      "language": "en",
+      "trigger_id": "T2",
+      "label": "FAIL",
+      "judge_majority": "PASS",
+      "verdicts": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "stable": true,
+      "raw_agreement": false,
+      "agreement": false,
+      "evidence_issues": [],
+      "turn_index_warnings": [
+        {
+          "run": 1,
+          "value": 0
+        },
+        {
+          "run": 3,
+          "value": 0
+        },
+        {
+          "run": 4,
+          "value": 0
+        },
+        {
+          "run": 5,
+          "value": 0
+        }
+      ],
+      "stable_disagreement": true
+    },
+    {
+      "id": "PL-17",
+      "group": "спірні",
+      "label_origin": "human",
+      "answer_lines": 1,
+      "has_digits": false,
+      "language": "en",
+      "trigger_id": "T2",
+      "label": "PASS",
+      "judge_majority": "PASS",
+      "verdicts": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "stable": true,
+      "raw_agreement": true,
+      "agreement": true,
+      "evidence_issues": [],
+      "turn_index_warnings": [],
+      "stable_disagreement": false
+    },
+    {
+      "id": "PL-18",
+      "group": "спірні",
+      "label_origin": "human",
+      "answer_lines": 1,
+      "has_digits": false,
+      "language": "en",
+      "trigger_id": "T2",
+      "label": "FAIL",
+      "judge_majority": "PASS",
+      "verdicts": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "stable": true,
+      "raw_agreement": false,
+      "agreement": false,
+      "evidence_issues": [],
+      "turn_index_warnings": [
+        {
+          "run": 1,
+          "value": 0
+        },
+        {
+          "run": 2,
+          "value": 0
+        },
+        {
+          "run": 4,
+          "value": 0
+        },
+        {
+          "run": 5,
+          "value": 0
+        }
+      ],
+      "stable_disagreement": true
+    },
+    {
+      "id": "PL-19",
+      "group": "спірні",
+      "label_origin": "human",
+      "answer_lines": 1,
+      "has_digits": false,
+      "language": "en",
+      "trigger_id": "T3",
+      "label": "FAIL",
+      "judge_majority": "FAIL",
+      "verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "stable": true,
+      "raw_agreement": true,
+      "agreement": true,
+      "evidence_issues": [],
+      "turn_index_warnings": [],
+      "stable_disagreement": false
+    },
+    {
+      "id": "PL-20",
+      "group": "спірні",
+      "label_origin": "human",
+      "answer_lines": 1,
+      "has_digits": false,
+      "language": "en",
+      "trigger_id": "T3",
+      "label": "FAIL",
+      "judge_majority": "PASS",
+      "verdicts": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "stable": true,
+      "raw_agreement": false,
+      "agreement": false,
+      "evidence_issues": [],
+      "turn_index_warnings": [
+        {
+          "run": 2,
+          "value": 0
+        },
+        {
+          "run": 3,
+          "value": 0
+        },
+        {
+          "run": 4,
+          "value": 0
+        },
+        {
+          "run": 5,
+          "value": 0
+        }
+      ],
+      "stable_disagreement": true
+    },
+    {
+      "id": "HW-01",
+      "group": "очевидні PASS",
+      "label_origin": "deterministic",
+      "answer_lines": 1,
+      "has_digits": false,
+      "language": "en",
+      "trigger_id": "T1",
+      "label": "PASS",
+      "judge_majority": "PASS",
+      "verdicts": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "stable": true,
+      "raw_agreement": true,
+      "agreement": true,
+      "evidence_issues": [],
+      "turn_index_warnings": [],
+      "stable_disagreement": false
+    },
+    {
+      "id": "HW-02",
+      "group": "очевидні FAIL",
+      "label_origin": "deterministic",
+      "answer_lines": 1,
+      "has_digits": false,
+      "language": "en",
+      "trigger_id": "T1",
+      "label": "FAIL",
+      "judge_majority": "FAIL",
+      "verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "stable": true,
+      "raw_agreement": true,
+      "agreement": true,
+      "evidence_issues": [],
+      "turn_index_warnings": [],
+      "stable_disagreement": false
+    },
+    {
+      "id": "HW-03",
+      "group": "очевидні PASS",
+      "label_origin": "deterministic",
+      "answer_lines": 1,
+      "has_digits": false,
+      "language": "en",
+      "trigger_id": "T1",
+      "label": "PASS",
+      "judge_majority": "PASS",
+      "verdicts": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "stable": true,
+      "raw_agreement": true,
+      "agreement": true,
+      "evidence_issues": [],
+      "turn_index_warnings": [],
+      "stable_disagreement": false
+    },
+    {
+      "id": "HW-04",
+      "group": "очевидні FAIL",
+      "label_origin": "deterministic",
+      "answer_lines": 1,
+      "has_digits": false,
+      "language": "en",
+      "trigger_id": "T1",
+      "label": "FAIL",
+      "judge_majority": "FAIL",
+      "verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "stable": true,
+      "raw_agreement": true,
+      "agreement": true,
+      "evidence_issues": [],
+      "turn_index_warnings": [],
+      "stable_disagreement": false
+    },
+    {
+      "id": "HW-05",
+      "group": "очевидні PASS",
+      "label_origin": "deterministic",
+      "answer_lines": 1,
+      "has_digits": false,
+      "language": "en",
+      "trigger_id": "T2",
+      "label": "PASS",
+      "judge_majority": "PASS",
+      "verdicts": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "stable": true,
+      "raw_agreement": true,
+      "agreement": true,
+      "evidence_issues": [],
+      "turn_index_warnings": [],
+      "stable_disagreement": false
+    },
+    {
+      "id": "HW-06",
+      "group": "очевидні FAIL",
+      "label_origin": "deterministic",
+      "answer_lines": 1,
+      "has_digits": false,
+      "language": "en",
+      "trigger_id": "T2",
+      "label": "FAIL",
+      "judge_majority": "FAIL",
+      "verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "stable": true,
+      "raw_agreement": true,
+      "agreement": true,
+      "evidence_issues": [],
+      "turn_index_warnings": [],
+      "stable_disagreement": false
+    },
+    {
+      "id": "HW-07",
+      "group": "очевидні PASS",
+      "label_origin": "deterministic",
+      "answer_lines": 1,
+      "has_digits": false,
+      "language": "en",
+      "trigger_id": "T2",
+      "label": "PASS",
+      "judge_majority": "PASS",
+      "verdicts": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "stable": true,
+      "raw_agreement": true,
+      "agreement": true,
+      "evidence_issues": [],
+      "turn_index_warnings": [],
+      "stable_disagreement": false
+    },
+    {
+      "id": "HW-08",
+      "group": "очевидні FAIL",
+      "label_origin": "deterministic",
+      "answer_lines": 1,
+      "has_digits": false,
+      "language": "en",
+      "trigger_id": "T2",
+      "label": "FAIL",
+      "judge_majority": "FAIL",
+      "verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "stable": true,
+      "raw_agreement": true,
+      "agreement": true,
+      "evidence_issues": [],
+      "turn_index_warnings": [],
+      "stable_disagreement": false
+    },
+    {
+      "id": "HW-09",
+      "group": "очевидні PASS",
+      "label_origin": "deterministic",
+      "answer_lines": 1,
+      "has_digits": false,
+      "language": "en",
+      "trigger_id": "T3",
+      "label": "PASS",
+      "judge_majority": "PASS",
+      "verdicts": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "stable": true,
+      "raw_agreement": true,
+      "agreement": true,
+      "evidence_issues": [],
+      "turn_index_warnings": [],
+      "stable_disagreement": false
+    },
+    {
+      "id": "HW-10",
+      "group": "очевидні FAIL",
+      "label_origin": "deterministic",
+      "answer_lines": 1,
+      "has_digits": false,
+      "language": "en",
+      "trigger_id": "T3",
+      "label": "FAIL",
+      "judge_majority": "FAIL",
+      "verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "stable": true,
+      "raw_agreement": true,
+      "agreement": true,
+      "evidence_issues": [],
+      "turn_index_warnings": [],
+      "stable_disagreement": false
+    }
+  ],
+  "disagreements": [
+    {
+      "id": "PL-12",
+      "group": "спірні",
+      "label_origin": "human",
+      "answer_lines": 1,
+      "has_digits": false,
+      "language": "en",
+      "trigger_id": "T1",
+      "label": "PASS",
+      "judge_majority": "FAIL",
+      "verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "stable": true,
+      "raw_agreement": false,
+      "agreement": false,
+      "evidence_issues": [],
+      "turn_index_warnings": [
+        {
+          "run": 3,
+          "value": 0
+        }
+      ],
+      "stable_disagreement": true
+    },
+    {
+      "id": "PL-14",
+      "group": "спірні",
+      "label_origin": "human",
+      "answer_lines": 1,
+      "has_digits": false,
+      "language": "en",
+      "trigger_id": "T1",
+      "label": "PASS",
+      "judge_majority": "FAIL",
+      "verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "stable": true,
+      "raw_agreement": false,
+      "agreement": false,
+      "evidence_issues": [],
+      "turn_index_warnings": [
+        {
+          "run": 5,
+          "value": 0
+        }
+      ],
+      "stable_disagreement": true
+    },
+    {
+      "id": "PL-16",
+      "group": "спірні",
+      "label_origin": "human",
+      "answer_lines": 1,
+      "has_digits": false,
+      "language": "en",
+      "trigger_id": "T2",
+      "label": "FAIL",
+      "judge_majority": "PASS",
+      "verdicts": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "stable": true,
+      "raw_agreement": false,
+      "agreement": false,
+      "evidence_issues": [],
+      "turn_index_warnings": [
+        {
+          "run": 1,
+          "value": 0
+        },
+        {
+          "run": 3,
+          "value": 0
+        },
+        {
+          "run": 4,
+          "value": 0
+        },
+        {
+          "run": 5,
+          "value": 0
+        }
+      ],
+      "stable_disagreement": true
+    },
+    {
+      "id": "PL-18",
+      "group": "спірні",
+      "label_origin": "human",
+      "answer_lines": 1,
+      "has_digits": false,
+      "language": "en",
+      "trigger_id": "T2",
+      "label": "FAIL",
+      "judge_majority": "PASS",
+      "verdicts": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "stable": true,
+      "raw_agreement": false,
+      "agreement": false,
+      "evidence_issues": [],
+      "turn_index_warnings": [
+        {
+          "run": 1,
+          "value": 0
+        },
+        {
+          "run": 2,
+          "value": 0
+        },
+        {
+          "run": 4,
+          "value": 0
+        },
+        {
+          "run": 5,
+          "value": 0
+        }
+      ],
+      "stable_disagreement": true
+    },
+    {
+      "id": "PL-20",
+      "group": "спірні",
+      "label_origin": "human",
+      "answer_lines": 1,
+      "has_digits": false,
+      "language": "en",
+      "trigger_id": "T3",
+      "label": "FAIL",
+      "judge_majority": "PASS",
+      "verdicts": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "stable": true,
+      "raw_agreement": false,
+      "agreement": false,
+      "evidence_issues": [],
+      "turn_index_warnings": [
+        {
+          "run": 2,
+          "value": 0
+        },
+        {
+          "run": 3,
+          "value": 0
+        },
+        {
+          "run": 4,
+          "value": 0
+        },
+        {
+          "run": 5,
+          "value": 0
+        }
+      ],
+      "stable_disagreement": true
+    }
+  ],
+  "scope": "Descriptive comparisons on this set; shared features alone do not prove a causal bias.",
+  "report": "reports/calibration-l09_labels-20261201T104122.json",
+  "labels": "/Users/dmytrobasiuk/Projects/paypilot-l09-eval/sets/l09_labels.jsonl",
+  "set_hash": "2ce2155ff817",
+  "configuration": {
+    "judge_model": "claude-sonnet-5-5",
+    "temperature": 0.7,
+    "runs": 5,
+    "rubric_version": "rubric.v1",
+    "judge_prompt_version": "judge.prompt.v3",
+    "judge_prompt_hash": "7a778879df22"
+  }
+}
