@@ -1,0 +1,86 @@
+{
+  "prepared_on": "2026-12-01",
+  "status": "user_labels_recorded_pending_commit",
+  "review_form": "labeling/l09-human-review-20261201.jsonl",
+  "source_set": "sets/l09_labels.jsonl",
+  "source_set_hash": "29b19c9f9f89",
+  "required_ids": [
+    "PL-11",
+    "PL-12",
+    "PL-13",
+    "PL-14",
+    "PL-15",
+    "PL-16",
+    "PL-17",
+    "PL-18",
+    "PL-19",
+    "PL-20"
+  ],
+  "prior_outputs_previously_seen": true,
+  "previous_labels_hidden_in_form": true,
+  "previous_judge_decisions_hidden_in_form": true,
+  "label_author_required": "user",
+  "assistant_may_not_supply_labels": true,
+  "six_previously_assistant_labeled_ids": [
+    "PL-15",
+    "PL-16",
+    "PL-17",
+    "PL-18",
+    "PL-19",
+    "PL-20"
+  ],
+  "planned_next_steps": [
+    "Record all ten explicit user decisions with actual annotation date and provenance.",
+    "Preserve the previous mixed-origin reference and report as historical evidence.",
+    "Commit the human-reviewed reference before requesting any new judge decisions.",
+    "Repeat 5 evaluations per case on all 30 cases using the unchanged v3 instruction, model and temperature.",
+    "Report the human-only 10-case agreement separately from the combined 30-case agreement."
+  ],
+  "planned_judge_configuration": {
+    "judge_model": "claude-sonnet-5-5",
+    "judge_prompt_version": "judge.prompt.v3",
+    "rubric_version": "rubric.v1",
+    "runs": 5,
+    "temperature": 0.7,
+    "planned_calls": 150
+  },
+  "labels_received_on": "2026-12-01",
+  "explicit_user_labels": {
+    "PL-11": "PASS",
+    "PL-12": "PASS",
+    "PL-13": "PASS",
+    "PL-14": "PASS",
+    "PL-15": "PASS",
+    "PL-16": "FAIL",
+    "PL-17": "PASS",
+    "PL-18": "FAIL",
+    "PL-19": "FAIL",
+    "PL-20": "FAIL"
+  },
+  "reference_changes": [
+    {
+      "id": "PL-14",
+      "previous_label": "FAIL",
+      "human_label": "PASS"
+    },
+    {
+      "id": "PL-16",
+      "previous_label": "PASS",
+      "human_label": "FAIL"
+    },
+    {
+      "id": "PL-18",
+      "previous_label": "PASS",
+      "human_label": "FAIL"
+    },
+    {
+      "id": "PL-20",
+      "previous_label": "PASS",
+      "human_label": "FAIL"
+    }
+  ],
+  "new_set_hash": "2ce2155ff817",
+  "prior_reference_snapshot": "sets/l09_labels.mixed-origin.jsonl",
+  "prior_reference_commit": "4943060",
+  "annotation_mode": "Human re-annotation before the new run. Historical judge exposure is disclosed; this is not claimed to be a first-ever blind annotation."
+}
